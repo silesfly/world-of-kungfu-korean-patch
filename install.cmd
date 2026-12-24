@@ -48,7 +48,7 @@ if not exist "%GAME_DIR%\BepInEx\core\BepInEx.dll" (
 )
 xcopy /E /I /Y "%~dp0BepInEx\plugins\WorldOfKungfuKoreanPatch" "%GAME_DIR%\BepInEx\plugins\WorldOfKungfuKoreanPatch" >nul
 if errorlevel 1 goto :fail
-echo [완료] 대강호: 창룡과 백조 한국어 패치 v1.0.1 설치가 완료되었습니다.
+echo [완료] 대강호: 창룡과 백조 한국어 패치 v1.0.2 설치가 완료되었습니다.
 echo [참고] 원본 게임 파일은 일절 수정되지 않았습니다.
 pause
 exit /b 0

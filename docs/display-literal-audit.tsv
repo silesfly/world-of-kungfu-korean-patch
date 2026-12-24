@@ -1,0 +1,229 @@
+type	method	literal	class	evidence
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<红>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	checkSkillShowInSceneInfo	<绿>	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	SkillB03CheckFormat	暴击率	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	SkillB03CheckFormat	暴击伤害	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+CheckSkillFormat	SkillB03CheckFormat	连击率	화면에 안 나옴	Documents/TheWorldOfKongFu 진단 JSON 파일만 출력(화면 표시 없음)
+DebugBattle	OnClickSave	Todo:修改角色数据	화면에 안 나옴	Debug.Log (에디터 전투 디버그)
+BattleController	StartSaveRecordThreadedTask	正在存档中	화면에 안 나옴	Debug.Log/Debug.LogWarning (저장·로드 진행/오류 로그)
+BattleController	StartLoadRecordThreadedTask	正在读档中	화면에 안 나옴	Debug.Log/Debug.LogWarning (저장·로드 진행/오류 로그)
+BattleController	LoadSpecialRecord	丢失战斗数据存档角色:正常顺序	화면에 안 나옴	Debug.Log/Debug.LogWarning (저장·로드 진행/오류 로그)
+BattleController	LoadSpecialRecord	丢失战斗数据存档角色:额外数据	화면에 안 나옴	Debug.Log/Debug.LogWarning (저장·로드 진행/오류 로그)
+CommonFunc	ConvertToChineseNumber	零	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	零	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	一	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	二	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	三	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	四	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	五	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	六	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	七	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	八	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+CommonFunc	ConvertToChineseNumber	九	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴 미사용(호출자 SectCanvasController/TraitIconController는 표시 전용)
+InjuryCalManager	AttributeAddAttack	属性伤害增加SpATKup injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加DefATKup injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加LowSpATKup injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加LowDefATKup injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加LowHpATKup injury *= (1f + (1f - 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加EnemyLowHpATKup injury *= (1f + (1f - 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加HpATKup injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加EnemyHpATKup injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	属性伤害增加 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	敌人属性伤害增加 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	AttributeAddAttack	敌人属性伤害增加 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	WugongSkillAddAttack	武功Skill [	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	WugongSkillAddAttack	] 伤害增加 injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	WugongStyleAddAttack	武功流派伤害增加 injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	WugongDebuffAddAttack	敌人debuff导致伤害增加 injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	WugongDebuffAddAttack	自身debuff导致伤害增加 injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+InjuryCalManager	MenpaiWugongAddAttack	门派武学伤害增加 injury *= (1f + 	화면에 안 나옴	IsDamageLog 조건부 Debug.Log (전투 계산 로그)
+SkillTraitEquipManager	RunSkillDetails	//关闭绝学	화면에 안 나옴	Debug.Log/Debug.LogWarning 로그
+SkillTraitEquipManager	RunSkillDetails	人物连携	화면에 안 나옴	Debug.Log/Debug.LogWarning 로그
+SharedData	FormatDynamicText	写死数值	번역됨	ldstr 조각 교체 — 닉네임 목록이 빈 경우의 대체 문구
+SharedData	Translate2Hanzi	零[十, 百, 千]	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	零	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	零+	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	零	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	零([萬, 億])	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	億萬	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	億	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	零([万, 亿])	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	亿万	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	亿	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	一十	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	零	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	Translate2Hanzi	零	화면에 안 나옴	Prefix가 아라비아 숫자 반환 → 리터럴/정규식 미사용(호출자 DataRecordManager/ManualController/MapController 표시 전용)
+SharedData	.cctor	十	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	百	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	千	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	万	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	十	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	百	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	千	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	亿	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	十	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	百	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	千	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	零	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	一	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	二	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	三	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	四	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	五	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	六	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	七	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	八	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+SharedData	.cctor	九	화면에 안 나옴	NUMS/UNITS 배열은 Translate2Hanzi만 읽고 그 메서드는 Prefix로 대체됨
+BeforeBattleController	Start	选择上阵的角色	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — Find_id 실패로 "" 반환(원본 빈 라벨, 범위 밖)
+BeforeTeamController	Start	选择队伍成员	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — Find_id 실패로 "" 반환(원본 빈 라벨, 범위 밖)
+MapController	Awake	掉落	화면에 안 나옴	GameObject 이름 비교("掉落".Equals(name)) — 표시 아님
+MapController	Awake	掉落	화면에 안 나옴	GameObject 이름 비교("掉落".Equals(name)) — 표시 아님
+MapController	FixIssues	BETA-Fix Clear HengShan 中原篇大内高手围攻衡山前清场	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	Fix YueLuDongTingGe issues 东书门派 触发岳麓洞庭阁-2上官楠剧情	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	Fix JinJunYingDi-NanYang issues 中原篇江湖线南阳剧情后襄阳地区金兵营地南阳出口修正	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix YueLuDongTingGe-1C issues 岳麓洞庭阁1C中央挡门弟子删除	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix TingQinGe issues 听琴阁 STAGE_510_2 剧情触发后相应Layer打开	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix TingQinGe issues 听琴阁 STAGE_510_7 剧情触发后相应Layer打开	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix TingQinGe issues 听琴阁 STAGE_510_11 剧情触发后相应Layer打开	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix TingQinGe issues 听琴阁 STAGE_514_30 剧情触发后相应Layer打开	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix FengLingDuKou issues 风陵渡口西域黑老大事件补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix GaoChangShiJi issues 高昌市集共祭商人补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix stage-2212-linan-east issues 临安城通缉江湖线补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix stage-2212-linan-east issues 临安城通缉羽衣线补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix stage-303-hengyangcheng 衡阳城通缉补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 各个门派天下第一武林大会触发及少林寺清场	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 羽衣线胡姬酒肆后打开山口子关堵门	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 天煞孤星线终南山完颜雍剧情后打开山口子关堵门	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 石彦章二次入队	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 中原篇开启后在盲眼铁匠处清理白鹿洞书院小屋林瑛	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 中原篇开启后在盲眼铁匠处清理成都城客栈登云子等人	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 华山四侠剧情后，再回华山卡住问题修正	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 中原篇开始后修正衡山通往大地图的过图点	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 衡山派清场后，衡山（stage-306-hengshanpai-2）下方过图点修正	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 华山羽衣四侠个人告白后离开华山时重置华山去往大地图的过图点	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 完颜齐完颜雍兄弟谈话之后复原大殿上完颜雍	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 完颜齐完颜雍兄弟谈话之后复原大殿上胡漠北祝虎谋	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 羽衣线南阳关键选择后改造西侧营地为可访问状态	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 寒玉洞王害风李大路剧情后开启姑子庙孙麻瑛	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 羽衣四侠线也可在姑子庙后去曲家村收李大路	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 陈僧之&陈南絮线，打完波斯三使后更新乌屠昆弥状态	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 江湖线 衡阳抓密探前铲掉衡阳酒馆木挽风	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 羽衣线 衡山篝火告别所有队友后铲掉衡阳酒馆木挽风	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 羽衣线 包狗儿二次入队补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 羽衣线 小雪球二次入队补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 四大才子入队道具补丁	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	FixIssues	BETA-Fix 陈氏兄妹加入队伍后删除昆弥王墓入口二人	화면에 안 나옴	Debug.Log/Debug.LogWarning 패치 로그
+MapController	Explore	！！江湖上还未有此属性【	번역됨	ldstr 조각 교체(DisplayFragmentMap) — m_Explore_Text/ChatLog 합성문
+MapController	Explore	 对你的好感度<color=green>上升</color>了 	번역됨	ldstr 조각 교체(DisplayFragmentMap) — m_Explore_Text/ChatLog 합성문
+MapController	Explore	 对你的好感度<color=red>降低</color>了 	번역됨	ldstr 조각 교체(DisplayFragmentMap) — m_Explore_Text/ChatLog 합성문
+MapController	Explore	物品【	번역됨	ldstr 조각 교체(DisplayFragmentMap) — m_Explore_Text/ChatLog 합성문
+MapController	Explore	】好像发生了很尴尬的事情	번역됨	ldstr 조각 교체(DisplayFragmentMap) — m_Explore_Text/ChatLog 합성문
+MapController	Explore	！！江湖上还未有此物品【	번역됨	ldstr 조각 교체(DisplayFragmentMap) — m_Explore_Text/ChatLog 합성문
+MapController	Explore	！！江湖上还未有此武功【	번역됨	ldstr 조각 교체(DisplayFragmentMap) — m_Explore_Text/ChatLog 합성문
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	背包中有【	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	背包中没有物品【	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	不明物品【	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	哎呦，不错哦！	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	哎呀~，你干嘛~~	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	噗~	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	哗啦~ 枯嚓~	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	啪！	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	当前周目数 = 	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	已通关次数 = 	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	当前	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	周目，已通关	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	次	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	移动速度倍率 = 	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	移动速度倍率 = 	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	瞬移能力，开启！	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	瞬移能力，关闭！	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	天之声	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	获取感悟点	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	成功获取感悟点	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	刷新矿物	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	刷新成功	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	刷新矿物	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	刷新失败	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	InputCheate	测试大黄狗_	화면에 안 나옴	치트 입력(InputCheate) 전용 天之声 채팅 — 정상 화면 미도달, 범위 밖
+MapController	LeaveTeam	LeaveTeam(): 武器 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	LeaveTeam	LeaveTeam(): 武器 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	LeaveTeam	LeaveTeam(): 防具 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	LeaveTeam	LeaveTeam(): 防具 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	LeaveTeam	LeaveTeam(): 饰品 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	LeaveTeam	LeaveTeam(): 饰品 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	LeaveTeam	LeaveTeam(): 武学 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	LeaveTeam	LeaveTeam(): 武学 	화면에 안 나옴	MonoBehaviour.print 로그
+MapController	EventAction	荒郊野坟，啥都没有。	번역됨	AddChatList 표시 시점 번역(TSV 완전 일치) — e03 무덤 대화 기록
+Menu2Controller	Open	好暖和的<color=orange>篝火</color>，烤点什么好呢？	번역됨	ldstr 조각 교체 — m_Bottom Text/상점 버튼 라벨
+Menu2Controller	Open	好奇妙的<color=orange>火锅</color>，涮点什么好呢？	번역됨	ldstr 조각 교체 — m_Bottom Text/상점 버튼 라벨
+Menu2Controller	Open	你想对 <color=orange>	번역됨	ldstr 조각 교체 — m_Bottom Text/상점 버튼 라벨
+Menu2Controller	Open	</color> 做点什么？	번역됨	ldstr 조각 교체 — m_Bottom Text/상점 버튼 라벨
+Menu2Controller	Open	商店	번역됨	ldstr 조각 교체 — m_Bottom Text/상점 버튼 라벨
+Menu2Controller	Open	你想做点什么？	번역됨	ldstr 조각 교체 — m_Bottom Text/상점 버튼 라벨
+PackageController	OnButtonEquipClick	 学习 	화면에 안 나옴	MonoBehaviour.print 로그
+PackageController	UseSelectedItem	[Package]: UseSelectedItem(): 准备使用 	화면에 안 나옴	MonoBehaviour.print 로그
+PackageController	UseSelectedItem	[Package]: UseSelectedItem(): 准备使用 	화면에 안 나옴	MonoBehaviour.print 로그
+Starter3Controller	OnButtonClick	破庙大侠	번역됨	FormatDynamicText 삽입 시점 번역(세이브 값은 원문 유지)
+MapLoader	AddressablesLoadMap	 开始加载区域地图	화면에 안 나옴	Debug.Log 로딩 로그
+MapLoader	AddressablesLoadOneMap	开始加载区域地图	화면에 안 나옴	Debug.Log 로딩 로그
+MapLoader/<>c__DisplayClass14_0	<AddressablesLoadMap>b__0	 加载区域地图 ： 	화면에 안 나옴	Debug.Log(어드레서블 로딩 콜백 로그)
+MapLoader/<>c__DisplayClass14_0	<AddressablesLoadMap>b__1	 加载区域地图成功	화면에 안 나옴	Debug.Log(어드레서블 로딩 콜백 로그)
+MapLoader/<>c__DisplayClass15_1	<AddressablesLoadOneMap>b__0	 加载区域地图 ： 	화면에 안 나옴	Debug.Log(어드레서블 로딩 콜백 로그)
+CautionLangSelect	Start	长按跳过动画	번역됨	Text.text 할당 → exact match 훅이 한국어로 치환(중국어 OS 한정 경로)
+SectCanvasController	InitSectCanvas	剑法	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	刀法	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	棍法	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	拳掌	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	指法	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	暗器	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	音律	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	酒艺	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	内功	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	特殊	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	阵法	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	辅助	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	药经食谱	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	轻功	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SectCanvasController	InitSectCanvas	绝学	화면에 안 나옴	I18nGetLocalizedValue(한자 원문) 호출 — t01이 ID 기반이라 Find_id 실패 → "" 반환(원본 빈 라벨 버그, 범위 밖)
+SkillHoverShowInfo	SkillUI	自身	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)
+SkillHoverShowInfo	SkillUI	选中队友	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)
+SkillHoverShowInfo	SkillUI	选中敌人	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)
+SkillHoverShowInfo	SkillUI	选中角色	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)
+SkillHoverShowInfo	SkillUI	任意队友	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)
+SkillHoverShowInfo	SkillUI	任意敌人	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)
+SkillHoverShowInfo	SkillUI	战斗开始时，	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)
+SkillHoverShowInfo	SkillUI	行动时，	화면에 안 나옴	ldstr 조각 교체함(방어적). 다만 SkillUI IL 오프셋 0D23-0D2F에서 text4/text6을 ""로 덮은 뒤 info=text4+text6+text9를 만들므로 현재 빌드에서는 표시에 도달하지 않음(사문자)

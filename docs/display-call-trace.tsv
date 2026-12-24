@@ -1,0 +1,18 @@
+target	caller	result-consumer	verdict	evidence
+SharedData.FormatDynamicText	MapController.FormatDynamicText	ret	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.FormatDynamicText	JourneyListController.SubButtonProcess	String::Concat | Text::set_text | ldloc.s | Graphic::get_rectTransform	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+MapController.FormatDynamicText	MapController.AddChatList	stloc.3 | ldloc.s | ldfld Row::rumourid | stloc.2 | local V3 -> ldloc.2 | ldloc.s | stfld ChatInfo::text	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+MapController.FormatDynamicText	MapController.Explore	Text::set_text | ldarg.0 | ldc.i4.5 | newarr	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+MapController.FormatDynamicText	MapController.Explore	stloc.s | ldloc.s | ldc.i4.s | ldc.i4.0 | local V20 -> ldc.i4.s | ldc.i4.0 | Text::set_text	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+MapController.FormatDynamicText	SelectorController.Open	Text::set_text | ldarg.s | ldc.i4.s | ldc.i4.0	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+MapController.FormatDynamicText	SelectorController.Open	Text::set_text | ldarg.0 | ldfld SelectorController::btnobjs | ldloc.2	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+CommonFunc.ConvertToChineseNumber	SectCanvasController.InitSectCanvas	Text::set_text | ldloc.s | ldfld Row::isLockTrait | ldstr "1"	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+CommonFunc.ConvertToChineseNumber	TraitIconController.InitTraitIcon	stloc.s | br.s | ldarg.0 | ldfld TraitIconController::traitItemData | local V4 -> Text::set_text | ldarg.0	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+CommonFunc.ConvertToChineseNumber	TraitIconController.InitTraitIcon	stloc.s | ldarg.0 | Component::get_transform | ldstr "Index/Text" | local V4 -> Text::set_text | ldarg.0	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.Translate2Hanzi	DataRecordManager.UpdateSpecial	String::Format | stelem.ref | dup | ldc.i4.2	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.Translate2Hanzi	DataRecordManager.UpdateSpecial	String::Format | stelem.ref | dup | ldc.i4.2	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.Translate2Hanzi	DataRecordManager.UpdateSpecial	String::Format | stelem.ref | dup | ldc.i4.2	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.Translate2Hanzi	ManualController.NextPage	ldstr "I18N_LangChat_9" | CommonFunc::I18nGetLocalizedValue | String::Concat | Text::set_text	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.Translate2Hanzi	ManualController.PrevPage	ldstr "I18N_LangChat_9" | CommonFunc::I18nGetLocalizedValue | String::Concat | Text::set_text	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.Translate2Hanzi	MapController.InputCheate	stelem.ref | dup | ldc.i4.2 | ldstr "周目，已通关"	표시 전용	결과가 문자열 조립·Text 표시로만 흐름
+SharedData.Translate2Hanzi	MapController.InputCheate	stelem.ref | dup | ldc.i4.4 | ldstr "次"	표시 전용	결과가 문자열 조립·Text 표시로만 흐름

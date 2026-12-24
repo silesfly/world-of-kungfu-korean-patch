@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>WorldOfKungfuKoreanPatch.HookFixtures</AssemblyName>
+    <RootNamespace>WorldOfKungfuKoreanPatch.HookFixtures</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- Test-only stand-in assembly: never packaged, never referenced by the plugin. -->
+    <HarmonyDir Condition="'$(HarmonyDir)' == ''">$(MSBuildThisFileDirectory)../../../.local/wt-display/refs</HarmonyDir>
+    <PluginBuildDir Condition="'$(PluginBuildDir)' == ''">$(MSBuildThisFileDirectory)../../../.local/wt-display/out/Release/net472</PluginBuildDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyDir)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="WorldOfKungfuKoreanPatch">
+      <HintPath>$(PluginBuildDir)/WorldOfKungfuKoreanPatch.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

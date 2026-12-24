@@ -1,0 +1,533 @@
+scene_text	classes	occurrences	sample_path	verdict	evidence	action	translation
+狗剩	Text	212	BattleCanvas/Panel/FlowStatus/Area/Area1/SelcetTeammate/Name	덮임	기본값(실행 중 플레이어·행 데이터가 덮어씀)	번역안함	
+气血气血气	Text	53	BattleCanvas/Panel/FlowStatus/Area/Area1/Status1/AGI/Title/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+九	Text	52	Icon/Icon/Price/Buy/TraitNineGrid/Icon/Index/Text	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	
+基础及天赋点属性: {0}({1}+{2})	Text	29	BattleCanvas/Panel/FlowStatus/Area/Area3/SkillAttr/Darts/Hover/TextArea/Basic	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+00 时 00 分 00 秒	Text	27	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|0/HaveData/GameDuration	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	
+测试数据测试数据测试数据测试数据测试数据测试数据测试数据	Text	27	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|0/HaveData/Name	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	
+1000文	Text	25	BattleCanvas/Panel/FlowStatus/Area/Area6/ItemList/Viewport/Content/Stealable1/FullName/Price	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+测试数据	Text	18	HoverCanvas/Panel/HoverItem/Equiped/icon/Name	덮임	개발·시험용 문자열	번역안함	
+选择选择选择选择选择选择选择选择选择选择选择选择选择选择	Text	10	Canvas/Panel/Selector/Choice/Choice (1)/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+经验.11111/11111	Text	8	BattleCanvas/Panel/CurrentPlayer/NameUI/Exp	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+等级.<size=35>20</size>	Text	7	BattleCanvas/Panel/CurrentPlayer/NameUI/LV	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+一	Text	6	Icon/Icon/Price/Buy/Icon/IconMask/Hover/TextArea/Additional	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	일
+等级.	Text	6	AttackButton/Lv/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	경지.
+七	Text	5	Icon/Icon/Price/Buy/TraitNineGrid/Icon/Num	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	
+三	Text	5	Icon/Icon/Price/Buy/TraitNineGrid/Trait|3/Num	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	
+二	Text	5	Icon/Icon/Price/Buy/TraitNineGrid/Trait|2/Num	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	이
+五	Text	5	Icon/Icon/Price/Buy/TraitNineGrid/Trait|5/Num	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	
+八	Text	5	Icon/Icon/Price/Buy/TraitNineGrid/Trait|8/Num	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	
+六	Text	5	Icon/Icon/Price/Buy/TraitNineGrid/Text/Num	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	
+四	Text	5	Icon/Icon/Price/Buy/TraitNineGrid/Trait|4/Num	덮임	한자 숫자 자리표시(실행 중 ConvertToChineseNumber가 아라비아 숫자로 밀어냄)	번역안함	
+江湖小虾米	Text	5	BattleCanvas/Panel/CurrentPlayer/NameUI/Name	덮임	기본값(실행 중 플레이어·행 데이터가 덮어씀)	번역안함	
+测试武功	Text	5	Achievement/Name	덮임	개발·시험용 문자열	번역안함	
+测试特性	Text	4	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_14/IconMask/IconBG/IconPixel/LV/Text	덮임	개발·시험용 문자열	번역안함	
+等待中...	Text	4	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	대기 중...
+「游历江湖之人」还可选择 <color=green>{0}</color> 件道具继承到下个周目	Text	3	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_4/IconMask/Lable/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+等级.99<size= 25><color=#918574>/99</color></size>	Text	3	AtlasCanvas/Panel/BG/Wugong/Info/ScrollView_New/Viewport/Content/AtlasWuGongBtn/Unlock/Level	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+系统存档-01	Text	3	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|0/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-01
+角色名称	Text	3	Canvas/Panel/Dialog/Name/Text	덮임	기본값(실행 중 플레이어·행 데이터가 덮어씀)	번역안함	
+悬停说明\n悬停说明\n悬停说明	Text	2	SpecialSlot/Hover/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+测试人物	Text	2	AtlasCanvas/Panel/BG/Charatcer/Info/ScrollView_New/Viewport/Content/AtlasCharaBtn/Name/Text	덮임	개발·시험용 문자열	번역안함	
+测试剑法	Text	2	AtlasCanvas/Panel/BG/Wugong/Info/ScrollView_New/Viewport/Content/AtlasWuGongBtn/Lock/Name	덮임	개발·시험용 문자열	번역안함	
+测试剑法测试剑法测试剑法测试剑法测试剑法测试剑法测试剑法	Text	2	AtlasCanvas/Panel/BG/Wugong/Info/ScrollView_New/Viewport/Content/AtlasWuGongBtn/Lock/Des	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+测试装备	Text	2	AtlasCanvas/Panel/BG/Equip/Info/ScrollView_New/Viewport/Content/AtlasEquipBtn/Name/Text	덮임	개발·시험용 문자열	번역안함	
+等级.30	Text	2	Canvas/Panel/Wanted/LV/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+获得[ItemType] 【[ItemName]】*[ItemNum]	Text	2	BattleCanvas/Panel/InteruptInfo/Info/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+0 文	Text	1	Canvas/Panel/Return/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+9999<size=32><color=#E5BD69> 文</color></size>	Text	1	Wanted/Money/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+9999<size=32><color=#E5BD69>文</color></size>	Text	1	Canvas/Panel/Wanted/Money/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+「游历江湖之人」还可选择 <color=green>*#NUM#</color> 件道具继承到下个周目	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+「游历江湖之人」还可选择 <color={0}>{1}</color> 件道具继承到下个周目	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_4/Level/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	「강호를 유람하는 자」는 <color={0}>{1}</color>개의 아이템을 다음 주차에 이어받을 수 있습니다
+「遊歷江湖之人」還可選擇<color=green>*#NUM#</color>件道具繼承到下個周目	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_2/Name	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+中国文化概念中中国文化概念\n中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念	Text	1	JourneyBlock/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+中国文化概念中中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念中国文化概念	Text	1	NoteBlock/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+你要干什么你要干什么你要干什么你要干什么你要干什么你要干什么	Text	1	Canvas/Panel/MenuBottom/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+啥啥啥	Text	1	JourneySub/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+回合 <color=#E3D1AD><size=35>999</size></color>	Text	1	BattleCanvas/Panel/TurnDisp/Txt	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+审批文号：国新出审〔2024〕1452号      著作权人：深圳市凉屋游戏科技有限公司  运营单位：深圳市凉屋游戏科技有限公司\n出版物号：ISBN 978-7-498-13711-1     出版单位：上海电子出版有限公司          游戏软著：2023SR0329553	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	심의번호: 국신출심〔2024〕1452호      저작권자: 선전시 량우 게임 테크 유한공사  운영사: 선전시 량우 게임 테크 유한공사\n출판물 번호: ISBN 978-7-498-13711-1     출판사: 상하이 전자출판 유한공사           게임 소프트웨어 등록: 2023SR0329553
+拳掌伤害 150 | 暴击率 5% | 暴击伤害 150% | 连击率 95% | 攻击吸内力+10%\n拳掌伤害 150 | 暴击率 5% | 暴击伤害 150% | 连击率 95% | 攻击吸内力+10%\n拳掌伤害 150 | 暴击率 5% | 暴击伤害 150% | 连击率 95% | 攻击吸内力+10%\n拳掌伤害 150 | 暴击率 5% | 暴击伤害 150% | 连击率 95% | 攻击吸内力+10%\n拳掌伤害 150 | 暴击率 5% | 暴击伤害 150% | 连击率 95% | 攻击吸内力+10%\n拳掌伤害 150 | 暴击率 5% | 暴击伤害 150% | 连击率 95% | 攻击吸内力+10%\n拳掌伤害 150 | 暴击率 5% | 暴击伤害 150% | 连击率 95% | 攻击吸内力+10%	Text	1	BattleCanvas/Panel/WuGongDisp/Txt	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	권장 피해 150 | 치명타율 5% | 치명타 피해 150% | 연격률 95% | 공격 시 내력 흡수+10%\n권장 피해 150 | 치명타율 5% | 치명타 피해 150% | 연격률 95% | 공격 시 내력 흡수+10%\n권장 피해 150 | 치명타율 5% | 치명타 피해 150% | 연격률 95% | 공격 시 내력 흡수+10%\n권장 피해 150 | 치명타율 5% | 치명타 피해 150% | 연격률 95% | 공격 시 내력 흡수+10%\n권장 피해 150 | 치명타율 5% | 치명타 피해 150% | 연격률 95% | 공격 시 내력 흡수+10%\n권장 피해 150 | 치명타율 5% | 치명타 피해 150% | 연격률 95% | 공격 시 내력 흡수+10%\n권장 피해 150 | 치명타율 5% | 치명타 피해 150% | 연격률 95% | 공격 시 내력 흡수+10%
+描述描述描述描述描述描述描述描述描述描述	Text	1	Achievement/Describe	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+根据国家防沉迷通知的相关要求和腾讯最新强化的防沉迷策略，由于您是未成年人，\r\n                           仅能在周五、周六、周日及法定节假日20时至21时进入游戏。	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Image	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	국가 게임 과몰입 방지 통지와 텐센트의 강화된 방지 정책에 따라, 미성년자이신 본인은\r\n                           금요일·토요일·일요일 및 법정 공휴일에만 20시~21시 사이에 게임에 접속할 수 있습니다.
+武功名称长长长长长长长	Text	1	AttackButton/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+武学要理武学要理武学要理武学要理武学要理武学要理	Text	1	TecsBlock/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+江湖传闻江湖传闻江湖传闻江湖传闻江湖传闻江湖传闻	Text	1	NewsBlock/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+测	Text	1	TraitPackageCanvas/Panel/TraitPackage/TraitInfo/Icon/Text	덮임	기본값(실행 중 플레이어·행 데이터가 덮어씀)	번역안함	
+测试数据测试数据测试数据测试测试	Text	1	SkillItem/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+测试武功测试武功测测试武功测试武功测	Text	1	KFSimpleItem/Name	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+测试特性测试特性	Text	1	StatusSub3/Panel/ChainTrait/Index/Name/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+等级.10/20	Text	1	KFSimpleItem/LV/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+等级.99<size= 25><color=#FFB800>/99</color></size>	Text	1	WuGongBtn/Level	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	
+系统存档-02	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|1/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-02
+系统存档-03	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|2/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-03
+系统存档-04	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|3/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-04
+系统存档-05	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|4/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-05
+系统存档-06	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|5/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-06
+系统存档-07	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|6/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-07
+系统存档-08	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|7/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-08
+系统存档-09	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|8/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-09
+系统存档-10	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|9/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-10
+系统存档-11	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|10/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-11
+系统存档-12	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|11/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-12
+系统存档-13	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|12/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-13
+系统存档-14	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|13/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-14
+系统存档-16	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|15/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	시스템 저장-16
+经验.	Text	1	StatusSub5/Panel/WuGong/Study/Lv/Exp/Text	덮임	형식 자리표시(실행 중 실제 값이 다시 채워짐)	번역안함	경험치.
+自动保存中....	Text	1	Canvas/Panel/AutoSave/Text	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+自动存档-最新	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|Newest/RecodeIndex/Text	덮임	행 템플릿 슬롯: 실행 중 같은 경로가 다른 값으로 바뀜(v102b 캡처)	번역안함	자동 저장-최신
+输入指令...	Text	1	Canvas/Panel/InputField/Placeholder	덮임	같은 글자 반복으로 폭을 채우는 자리표시	번역안함	
+攻击	Text/TextMeshProUGUI	10	BattleCanvas/Panel/DebugBattle1/Debug/ATK	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	기존번역	공격
+防御	Text/TextMeshProUGUI	10	BattleCanvas/Panel/DebugBattle1/Debug/DEF	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	기존번역	방어
+武功列表	Text/TextMeshProUGUI	2	BattleCanvas/Panel/DebugBattle1/Debug/WugongList	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	기존번역	무공 목록
+内力防御:	TextMeshProUGUI	1	BattleCanvas/Panel/DebugBattle1/Debug/NameList/ShowInfo/MpDefValue	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	신규번역	내력 방어:
+总防御:	TextMeshProUGUI	1	BattleCanvas/Panel/DebugBattle1/Debug/NameList/ShowInfo/TotalDefValue	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	신규번역	총 방어:
+战斗角色	TextMeshProUGUI	1	BattleCanvas/Panel/DebugBattle1/Debug/NameList	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	신규번역	전투 캐릭터
+物理防御:	TextMeshProUGUI	1	BattleCanvas/Panel/DebugBattle1/Debug/NameList/ShowInfo/DefValue	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	신규번역	물리 방어:
+蓝	TextMeshProUGUI	1	BattleCanvas/Panel/DebugBattle1/Debug/Mp	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	신규번역	내공
+血	TextMeshProUGUI	1	BattleCanvas/Panel/DebugBattle1/Debug/Hp	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	신규번역	체력
+角色攻击:	TextMeshProUGUI	1	BattleCanvas/Panel/DebugBattle1/Debug/NameList/ShowInfo/AtkValue	불확실	디버그 경로에서만 보임(정상 플레이에서 노출 여부 미확인)	신규번역	캐릭터 공격:
+队友	Text	141	BattleCanvas/Panel/FlowStatus/Area/Area1/SelcetTeammate/IconMask/Lable/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	동료
+·刀法招式威力	Text	112	HoverCanvas/Panel/HoverItem/Equiped/Add/Status-add1/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	·도법 초식 위력
+武功附加属性：3（溢出：2）	Text	95	BattleCanvas/Panel/FlowStatus/Area/Area1/Status1/AGI/Hover/TextArea/Wugong	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	무공 부가 속성: 3(초과: 2)
+物品剧情奖励属性：7	Text	95	BattleCanvas/Panel/FlowStatus/Area/Area1/Status1/AGI/Hover/TextArea/Additional	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	아이템 이야기 보상 속성: 7
+臂力：30/30	Text	95	BattleCanvas/Panel/FlowStatus/Area/Area1/Status1/AGI/Hover/Name/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	완력: 30/30
+角色的臂力值，修炼刀法、棍法或某些掌法需要一定的臂力值，升级加点时，臂力值每提升1点，增加5点攻击和5点防御	Text	95	BattleCanvas/Panel/FlowStatus/Area/Area1/Status1/AGI/Hover/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	캐릭터의 완력 값입니다. 도법, 곤법 또는 일부 장법을 수련하려면 일정 완력 값이 필요하며, 레벨업 시 점수를 배분할 때 완력 값이 1점 오를 때마다 공격력 5점과 방어력 5점이 증가합니다
+基础属性：22 （5+17）	Text	66	BattleCanvas/Panel/FlowStatus/Area/Area1/Status1/AGI/Hover/TextArea/Basic	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	기초 속성: 22 (5+17)
+装备特性附加属性：3（溢出：2）	Text	66	BattleCanvas/Panel/FlowStatus/Area/Area1/Status1/AGI/Hover/TextArea/EquipAndTrait	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	장비 특성 부가 속성: 3(초과: 2)
+空缺中	Text	60	Canvas/Panel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	비어 있음
+已使用	TextMeshProUGUI	47	Icon/Icon/Price/Buy/TraitNineGrid/Icon/Used/Text	표시	표시는 Used 이미지(LangSelect sprite ues-cn, 한국어 대체 그림 없음)이고 자식 TMP(사용됨)는 inactive=표시 시점 후크가 이미지를 끄고 자식 글자를 카드 오른쪽 위 빈 띠(카드 앵커 0.4~1 × 0.84~1)로 옮겨 켠다	기존번역	사용됨
+随从	Text	36	Icon/Icon/Price/Buy/Icon/IconImage/Hover/Line (1)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	수하
+武理	Text	32	BattleCanvas/Panel/FlowStatus/Area/Area3/SkillAttr/Darts/NameText	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무리
+装备特性附加属性：3 (溢出: 0)	Text	29	BattleCanvas/Panel/FlowStatus/Area/Area3/SkillAttr/Darts/Hover/TextArea/EquipAndTrait	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	장비 특성 부가 속성: 3 (초과: 0)
+拳掌	Text	28	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Hand/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	권장
+确认	Text	28	BattleCanvas/Panel/PauseMenu/ConfirmReBattle/ConfirmReBattleYes/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	확인
+内力	Text	27	AttackButton/Mp/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	내력
+空白数据	Text	27	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|0/NoData/Icon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	빈 데이터
+返回	Text	27	AtlasCanvas/Panel/BG/Return/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	돌아가기
+臂力	Text	26	HoverCanvas/Panel/HoverItem/Equiped/icon/Status	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	완력
+6 特殊武学	Text	25	BattleCanvas/Panel/FlowStatus/Area/Area6/ItemList/Viewport/Content/Stealable1/FullInfo/Info/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	6 특수 무공
+新物品	Text	25	BattleCanvas/Panel/FlowStatus/Area/Area6/ItemList/Viewport/Content/Stealable1/FullInfo/NewItem	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	새로운 아이템
+身法	Text	21	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/DartsBody/Darts_MOR/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	신법
+儒家武学	Text	20	HoverCanvas/Panel/HoverWuGong/Area1/OriginName	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	유가 무학
+所有	Text	19	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/DartsBody/Darts_MP/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든
+已入队	Text	18	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_1/IconMask/Lable/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	대오에 가입했습니다
+取消	Text	16	BattleCanvas/Panel/PauseMenu/Cancel/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	취소
+套装	Text	14	HoverCanvas/Panel/HoverItem/Equiped/Set/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	세트
+装备条件	Text	14	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장비 조건
+装备附加属性	Text	14	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/CloseAnnouncement	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장비 부가 속성
+男体型	Text	13	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_3/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	남성 체형
+气血	Text	12	BattleCanvas/Panel/CurrentPlayer/Border/ParaName/HP/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	기혈
+剑法	Text	11	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Sword/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	검법
+轻功	Text	11	BattleCanvas/Panel/CurrentPlayer/Border/ParaName/Sp/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	경공
+选择	Text	11	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	선택
+刀法	Text	10	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Knife/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	도법
+攻击距离	Text	10	BattleCanvas/Panel/WuGongDisp/Info/AtkRange/Image/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	공격 거리
+暗器	Text	10	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Darts/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	암기
+特殊武学	Text	10	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Special/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	특수무학
+选择距离	Text	10	BattleCanvas/Panel/WuGongDisp/Info/SelectRange/Image/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	거리 선택
+间隔距离	Text	10	BattleCanvas/Panel/WuGongDisp/Info/SpaceRange/Image/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	간격
+音律	Text	10	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Melody/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	음률
+修炼条件	Text	9	HoverCanvas/Panel/HoverWuGong/Area1/Limit/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	수련 조건
+内力消耗	Text	9	HoverCanvas/Panel/HoverWuGong/Area1/Status/Expend/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	내력 소모
+待入队	Text	9	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_1/IconMask/Lable/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	영입 대기 중
+指法	Text	9	Icon/Icon/Text/Icon/Mode1/IconImage/Hover/TextArea/Additional	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	지법
+提示信息	Text	9	Icon/Icon/Price/Buy/Icon/IconImage/Hover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	안내 정보
+攻击范围	Text	9	HoverCanvas/Panel/HoverWuGong/Area2/Range/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	공격 범위
+是	Text	9	HoverCanvas/Panel/HoverWuGong/Area2/Range/AddDamage/Num	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	예
+武功属性	Text	9	HoverCanvas/Panel/HoverWuGong/Area1/Status/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무공 속성
+武学威力	Text	9	HoverCanvas/Panel/HoverWuGong/Area1/Status/Power/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 위력
+武学附加效果	Text	9	HoverCanvas/Panel/HoverWuGong/Area2/Skill/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 추가 효과
+每等级增加属性	Text	9	HoverCanvas/Panel/HoverWuGong/Area1/Status-add/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	레벨당 속성 증가
+自动存档	Text	9	DataRecordCanvas/Panel/AutoSaveBtn/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	자동 저장
+范围增伤	Text	9	HoverCanvas/Panel/HoverWuGong/Area2/Range/AddDamage/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	범위 증폭
+酒艺	Text	9	Icon/Icon/Price/Buy/Icon/IconMask/Lock/Lock	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	주예
+降龙十八掌	Text	9	HoverCanvas/Panel/HoverWuGong/Name/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	항룡십팔장
+下一步	Text	8	Canvas/Panel/Cover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	다음 단계
+棍法	Text	8	Icon/Icon/Price/Buy/Icon/IconImage/Hover/TextArea/Additional	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	곤법
+已装备-武器	Text	7	HoverCanvas/Panel/HoverItem/Equiped/EquipType	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장착됨-무기
+悟性	Text	7	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/HandBody/Hand_MOR/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	오성
+确定	Text	7	Canvas/Panel/Mode1/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	확인
+绝学	Text	7	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Ultimate/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	절학
+装备-武器	Text	7	HoverCanvas/Panel/HoverItem/Select/EquipType	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장비-무기
+防具	Text	7	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/Gear/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	방어구
+主角	Text	6	BattleCanvas/Panel/GameSet/Player_NEW/CharacterList/Character1/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	주인공
+其他武器	Text	6	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/OtherWeapon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	기타 무기
+内功	Text	6	Icon/Icon/Price/Buy/Icon/Selected/Lock/Lock	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	내공
+刀	Text	6	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/Knife/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	도
+剑	Text	6	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/Sword/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	검
+所有武功	Text	6	Canvas/Panel/TryBeforBuy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든 무공
+所有装备	Text	6	AtlasCanvas/Panel/BG/Equip/Selecter/EquipAll/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든 장비
+拳套	Text	6	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/Hand/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	권갑
+文	Text	6	Icon/Icon/Price/Buy/Icon/Selected/Hover/TextArea/Additional	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	문
+棍	Text	6	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/Stick/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	봉
+药经食谱	Text	6	Canvas/Panel/TryBeforBuy/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	약경 식보
+辅助武学	Text	6	Canvas/Panel/Return/JoyIcon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	보조 무학
+阵法	Text	6	Icon/Icon/Price/Buy/TraitNineGrid	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	진법
+饰品	Text	6	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/Accessory/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장신구
+<< 返回	Text	5	Canvas/Panel/Next/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	<< 돌아가기
+倒序	Text	5	Canvas/Panel/TryBeforBuy/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	역순
+完整名称	Text	5	Icon/Icon/Price/Buy/Icon/IconImage/Hover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	전체 이름
+欢迎添加游戏到愿望单	Text	5	Canvas/Panel/Explore/BrowseURL/BACK/STEAM/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 찜 목록에 추가해 주세요
+正序	Text	5	Icon/Icon/Text/Icon/Text/Selected/Hover/LV/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	정순
+武器	Text	5	Canvas/Panel/Return	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무기
+矿石	Text	5	Canvas/Panel/Mode2/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	광석
+绑定账号	Text	5	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계정 연결
+重新排序	Text	5	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	다시 정렬
+中毒	Text	4	BuffInfoItem/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	중독
+书籍	Text	4	Icon/Icon/Text/Icon/Text/IconImage/Hover/AllyOrEnemy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	서적
+任务道具	Text	4	Icon/Icon/Text/Icon/Text/IconImage/Lock/Lock	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	임무 아이템
+定力	Text	4	Canvas/Panel/TryBeforBuy/Buy	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	정력
+属性	Text	4	BattleCanvas/Panel/FlowStatus/Area/Area2/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	속성
+战斗道具	Text	4	Icon/Icon/Price/Buy/TraitNineGrid/Text/BGLock	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	전투 아이템
+攻击力	Text	4	BattleCanvas/Panel/FlowStatus/Area/Area2/Status/Line1/ATK/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	공격력
+暴击伤害	Text	4	BattleCanvas/Panel/FlowStatus/Area/Area2/Status/Line2/Crit1/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	치명타 피해
+暴击率	Text	4	BattleCanvas/Panel/FlowStatus/Area/Area2/Status/Line1/Crit/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	치명타율
+根骨	Text	4	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_7/IconMask/IconBG/IconPixel/LV/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	근골
+模式简介	Text	4	Canvas/Panel/Return/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모드 개요
+模式设置	Text	4	Canvas	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모드 설정
+继续购买	Text	4	Canvas/Panel/Mode2	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계속 구매
+舔狗棒法	Text	4	AtlasCanvas/Panel/BG/Wugong/Info/ScrollView_New/Viewport/Content/AtlasWuGongBtn/Unlock/InfoBG/Name/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	아첨봉법
+药	Text	4	Icon/Text (Legacy)/AtlasInfo3	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	약
+装备	Text	4	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_16/IconMask	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장비
+贵重物	Text	4	Icon/Icon/Text/Icon/Mode1/Text/Lock/Text/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	귀중품
+返回标题	Text	4	BattleCanvas/Panel/PauseMenu/ConfirmBackTitle/ConfirmBackTitleYes/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	타이틀로 돌아가기
+连击率	Text	4	BattleCanvas/Panel/FlowStatus/Area/Area2/Status/Line3/Combo/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	연격률
+酒	Text	4	Icon/Icon/Price/Buy/Text/IconImage/Hover/Lable/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	술
+鉴定物	Text	4	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_7/Level	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	감정물
+锻造	Text	4	Canvas/Panel/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	단조
+防御力	Text	4	BattleCanvas/Panel/FlowStatus/Area/Area2/Status/Line2/DEF/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	방어력
+隐藏设置	Text	4	Canvas/Panel/Next/JoyIcon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	숨김 설정
+上官楠	Text	3	BattleCanvas/Panel/FlowStatus/Title/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	상관남
+保存	Text	3	BattleCanvas/Panel/ActionMenu/SaveRound/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	저장
+关闭	Text	3	BattleCanvas/Panel/FlowStatus/CloseFlowStatus/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	닫기
+内伤	Text	3	StatusMain/Panel/Character/Buff/Hurt/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	내상
+再等等	Text	3	BattleCanvas/Panel/PauseMenu/ConfirmBackTitle/ConfirmBackTitleCancel/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	조금만 더 기다려라
+击退	Text	3	StatusMain/Panel/Character/Buff/Fend/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	격퇴
+医术	Text	3	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	의술
+奇门之术	Text	3	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_6	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	기문지술
+威力	Text	3	AtlasCanvas/Panel/BG/Wugong/Info/ScrollView_New/Viewport/Content/AtlasWuGongBtn/Unlock/InfoBG/Power/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	위력
+封穴	Text	3	StatusMain/Panel/Character/Buff/Seal/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	점혈
+恢复购买	Text	3	Canvas/Panel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	구매 복원
+无	Text	3	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_11/IconMask/IconBG/IconPixel/LV/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	없음
+材料\n	Text	3	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/CloseWait/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	재료\n
+武功	Text	3	BattleCanvas/Panel/ActionMenu/Attack/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무공
+武学技法	Text	3	BattleCanvas/Panel/FlowStatus/Area/Area3/Ttile/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 기법
+流血	Text	3	StatusMain/Panel/Character/Buff/Bleed/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	유혈
+灼烧	Text	3	StatusMain/Panel/Character/Buff/Burn/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	연소
+盗术	Text	3	Canvas/Panel/TryBeforBuy/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	도술
+眉清目秀	Text	3	Icon/Icon/Price/Buy/Icon/Selected/Hover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	미청목수
+系统设置	Text	3	Canvas/Panel/Mode3	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	시스템 설정
+详情	Text	3	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View/Viewport/Content/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	상세 정보
+走火入魔	Text	3	StatusMain/Panel/Character/Buff/Mad/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	주화입마
+道德	Text	3	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_2/Level	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	도덕
+醉酒	Text	3	StatusMain/Panel/Character/Buff/Drunk/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	취기
+静音	Text	3	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/Panel_BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무음
+使用	Text	2	Icon/Icon/Text/Icon/Text/IconImage/Hover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	사용
+健康游戏忠告	Text	2	Canvas/Panel/Cover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	건강한 게임 권고
+全部	Text	2	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	전체
+剧情模式	Text	2	Canvas/Panel/Mode3/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	스토리 모드
+剧情记录	Text	2	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	스토리 기록
+加载存档	Text	2	BattleCanvas/Panel/GameSet/LoadRecord/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	불러오기
+卸载	Text	2	Icon/Icon/Price/Buy/Icon/IconMask/Hover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	제거
+商店名称	Text	2	Icon/Icon/Price/Buy/Icon/IconImage/Lock/Lock	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	상점 이름
+地图名称	Text	2	Canvas/Panel/Location_New/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	지도 이름
+基础属性	Text	2	Canvas/Panel/Mode3/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	기본 속성
+已选择	TextMeshProUGUI	2	Icon/Icon/Price/Buy/Icon/Selected/Hover/TextArea/Additional	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	선택됨
+开始游戏	TextMeshProUGUI	2	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	게임 시작
+强制更新	Text	2	Canvas/Panel/Mode3	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	강제 업데이트
+当前版本1.0.0，最新版本1.0.2。需要立即更新	Text	2	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	현재 버전 1.0.0, 최신 버전 1.0.2. 즉시 업데이트가 필요합니다
+快速离开迷宫	Text	2	Canvas/Panel/WalkMenu/ConfirmLeave/LeaveOk/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	미로 빠르게 나가기
+所有道具	Text	2	Icon/Icon/Price/Buy/Icon/Selected/Hover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든 아이템
+批量	Text	2	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_17/IconMask/IconBG/IconPixel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	일괄
+抵制不良游戏，拒绝盗版游戏。\n注意自我保护，谨防受骗上当。\n适度游戏益脑，沉迷游戏伤身。\n合理安排时间，享受健康生活。	Text	2	Canvas/Panel/Return	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	불량 게임을 배격하고 불법 복제 게임을 거부합니다.\n자기 보호에 주의하고 사기에 넘어가지 마십시오.\n적당한 게임은 머리에 이롭고, 과몰입은 몸을 상하게 합니다.\n시간을 알맞게 나누어 건강한 삶을 누리십시오.
+抵押	Text	2	Icon/Icon/Price/Buy/Text/Selected/Lock/Lock	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	저당
+数量	Text	2	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_13/Selected	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	수량
+更新游戏	Text	2	Canvas/Panel/Cover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	게임 업데이트
+武学图鉴	Text	2	AtlasCanvas/Panel/BG/Title/EquipPanel/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 도감
+江洋大盗白无常	Text	2	Canvas/Panel/Wanted/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강양대도 백무상
+江湖传闻	Text	2	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/CloseWait/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호의 소문
+江湖出身	Text	2	Canvas/Panel/Mode3	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호 출신
+江湖志	Text	2	Canvas/Panel/WalkMenu/WalkMain/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호지
+江湖模式	Text	2	Canvas/Panel/Mode2	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호 모드
+游戏难度：困难	Text	2	Canvas/Panel/Next/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 난이도: 어려움
+游戏难度：简单	Text	2	Canvas/Panel/Next/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 난이도: 쉬움
+点击继续 >>	Text	2	Canvas/Panel/TryBeforBuy/Panel_BG_Wait	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	계속하려면 클릭 >>
+特性	Text	2	BattleCanvas/Panel/FlowStatus/Area/Area5/Ttile/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	특성
+眉清目秀\n	Text	2	TraitPackageCanvas/Panel/TraitPackage/TraitInfo/TraitInfo/Add1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	미청목수\n
+确认是否要返回标题？	Text	2	BattleCanvas/Panel/PauseMenu/ConfirmBackTitle/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	타이틀로 돌아가시겠습니까?
+离开商店	Text	2	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_2/Selected	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	상점 나가기
+筛选	Text	2	Canvas/Panel/TryBeforBuy/RestoreBuy	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	필터
+继承	Text	2	Canvas/Panel/Mode2	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계승
+装备强化已满级，无法继续强化	Text	2	Canvas/Panel/Next/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	장비 강화가 최대치에 이르러 더 강화할 수 없습니다
+读取	Text	2	Canvas/Panel/WalkMenu/WalkSub/WalkLoad/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	읽기
+账号注销	Text	2	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_11/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계정 해지
+购买	Text	2	Icon/Icon/Text/Icon/Mode1/Selected/Hover/TextArea/Additional	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	구매
+购买完整版	Text	2	Canvas/Panel/TryBeforeBuy/TryBeforeBuy/Buy/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	정식판 구매
+赎回	Text	2	Icon/Icon/Price/Buy/Icon/Selected/Lock/Lock	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	상환
+重命名	Text	2	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_5	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	이름 변경
+重新战斗	Text	2	BattleCanvas/Panel/GameSet/ReLoad/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	재전투
+鉴定	Text	2	Icon/Text (Legacy)/AtlasInfo2	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	감정
+长按跳过动画	Text	2	Canvas/Panel/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	길게 눌러 애니메이션 건너뛰기
+门派特性	Text	2	SectCanvas/Panel/TraitsAndItems/TraitList/TraitTitle/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	문파 특성
+<< 前のページ	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	<< 이전 페이지
+· 四个突破特性，需要分别来自四个不同位特性|· 特别注意：<color=#FF9E0D>四个突破特性，在武学突破后将彻底消失，请慎重选择</color>	Text	1	Canvas/Panel/Return/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	· 네 개의 돌파 특성은 각각 서로 다른 네 개의 위치 특성에서 나와야 합니다|· 주의: <color=#FF9E0D>네 개의 돌파 특성은 무학 돌파 후 완전히 사라지므로 신중하게 선택하십시오</color>
+· 每次装备强化1次，增加1点锻造值\n· 武学等级提升1级，提升1点武学造诣	Text	1	StatusSub2/Panel/Status/Info/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	· 장비를 1회 강화할 때마다 단조 수치가 1 오릅니다\n· 무학 레벨이 1 오르면 무학 조예가 1 오릅니다
+·在九宫格上九个位置，选择特性进行武学自创\n·特性口诀：<color=#FF9E0D>二八为肩增功伤；六八为足特效强；一三七九属性涨；五局中央变无方</color>	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_8/IconMask	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	·구궁격 아홉 자리에서 특성을 골라 무학을 자작합니다\n·특성 요결: <color=#FF9E0D>둘과 여덟은 어깨라 공격 피해를 더하고, 여섯과 여덟은 발이라 특효가 강하며, 하나와 셋과 일곱과 아홉은 속성이 오르고, 다섯은 중앙에 있어 방향이 없습니다</color>
+·特定个三个特性组合可触发连锁特性，连锁特性只能同时触发一个\n·部分残缺特性占据的特性位置，不可以更换特性	Text	1	StatusSub3/Panel/TraitInfo/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	·특정한 세 가지 특성 조합은 연쇄 특성을 일으키며, 연쇄 특성은 한 번에 하나만 발동합니다\n·일부 결손 특성이 차지한 특성 자리는 다른 특성으로 바꿀 수 없습니다
+《大江湖之苍龙与白鸟》是一款怀旧像素风武侠RPG游戏，适用于年满12周岁及以上的用户，建议未成年人在家长监护下使用游戏产品。\r\n本游戏没有基于真实历史和现实事件的改编内容，包含主线及多分支剧情，通过对话交互、战斗和任务等推动剧情，为用户提供武侠江湖梦的游戏体验。\r\n本游戏中有用户实名认证系统，认证为未成年人的用户将接受以下管理：\r\n游戏中存在收费内容，未满8周岁的用户不能充值；\r\n8周岁以上未满16周岁的用户，单次充值金额不得超过50元人民币，每月充值金额累计不得超过200元人民币；\r\n16周岁以上未满18周岁的用户，单次充值金额不得超过100元人民币，每月充值金额累计不得超过400元人民币。\r\n未成年人用户只允许在周五、周六、周日和法定节假日每日20时至21时之间进入游戏游玩（不超过1小时游戏时长）\r\n本游戏以武侠江湖世界为主题，内容以为剧情体验及武学修炼为主，可以拓宽用户对武侠文化的了解。	TextMeshProUGUI	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	《대강호: 창룡과 백조》는 옛 감성의 픽셀 무협 RPG로, 만 12세 이상 이용자에게 적합하며, 미성년자는 보호자의 감독 아래 게임을 이용하시기를 권장합니다.\r\n본 게임은 실제 역사나 실제 사건을 각색한 내용이 없으며, 메인 스토리와 여러 갈래의 이야기를 담고 대화, 전투, 임무 등으로 이야기를 이끌어 무협 강호의 꿈을 체험하게 합니다.\r\n본 게임에는 이용자 실명 인증 시스템이 있으며, 미성년자로 인증된 이용자는 다음 관리 대상이 됩니다:\r\n게임 안에 유료 콘텐츠가 있으나, 만 8세 미만 이용자는 결제할 수 없습니다;\r\n만 8세 이상 16세 미만 이용자는 1회 결제 금액이 50위안을 넘을 수 없고, 월 결제 누계가 200위안을 넘을 수 없습니다;\r\n만 16세 이상 18세 미만 이용자는 1회 결제 금액이 100위안을 넘을 수 없고, 월 결제 누계가 400위안을 넘을 수 없습니다.\r\n미성년자 이용자는 금요일, 토요일, 일요일과 법정 공휴일의 20시~21시 사이에만 게임에 접속할 수 있습니다(1시간 이내).\r\n본 게임은 무협 강호 세계를 주제로 삼고 이야기 체험과 무학 수련을 중심으로 하여, 이용자가 무협 문화를 더 잘 이해하도록 돕습니다.
+《潇湘夜雨心诀》等级上升至 20！	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_15/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	《소상야우심결》 레벨이 20으로 올랐습니다!
+上传云存档	Text	1	DataRecordCanvas/Panel/CloudUpload/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	클라우드 저장 데이터 업로드
+上官楠 等级上升至 20！	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_16/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	상관남 레벨이 20으로 올랐습니다!
+下一页 >>	Text	1	Canvas/Panel/Mode3	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	다음 페이지 >>
+下载云存档	Text	1	DataRecordCanvas/Panel/CloudDownload/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	클라우드 세이브 다운로드
+东书线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20007/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	동서선 동료
+个人信息与权限	Text	1	Canvas/Panel/TryBeforBuy/Buy/Price	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	개인정보 및 권한
+个人信息收集查询结果	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_9/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	개인 정보 수집 조회 결과
+主音量	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_12/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	메인 볼륨
+二倍速	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_8/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	2배속
+云存档	Text	1	DataRecordCanvas/Panel/GameRecord/Viewport/Content/Data|Cloud/RecodeIndex/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	클라우드 저장소
+云存档说明	Text	1	Canvas/Panel/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	클라우드 저장 설명
+交谈	Text	1	Canvas/Panel/Menu/Chara/Talk/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	대화
+人物传记	Text	1	StatusMain/Panel/Menu/Sub|StatusSub6/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	인물 전기
+以下江湖人物（或动物）自愿成为你的随从，陪你出生入死！	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	다음 강호인(또는 동물)들이 자발적으로 당신의 수행원이 되어, 당신과 함께 생사를 함께할 것입니다!
+保存中……	Text	1	DataRecordCanvas/Panel/Doing/Image/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	저장 중……
+保存战斗阵容	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View/Viewport/Content/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	전투 편성 저장
+修炼中	Text	1	ItemBtn/Info1/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	수련 중
+修炼武功	Text	1	StatusSub5/Panel/WuGong/Study/Learn/New/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무공 수련
+全屏	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_16/IconMask/IconBG/IconPixel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	전체 화면
+全真线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20005/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	전진파 루트 동료
+全部特性	Text	1	TraitPackageCanvas/Panel/TraitPackage/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든 특성
+八字属相	Text	1	StatusSub6/Panel/Status/Fate/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	사주팔자와 띠
+兵器	Text	1	StatusSub4/Panel/Equips/Slot01/Text-01/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	병기
+其他江湖剑法	Text	1	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/SwordBody/Sword_Other/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	기타 강호검법
+内功心法	Text	1	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Skill/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	내공심법
+分辨率	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_2/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	해상도
+切磋	Text	1	Canvas/Panel/Menu/Chara/Fight/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	겨루기
+创功	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_4/IconMask/IconBG/IconPixel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	무공 창안
+初始武功：	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/Panel_BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	초기 무공:
+初始角色「乱世小鱼虾」-男	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	초기 캐릭터 「난세의 피라미」-남성
+初始银两：	Text	1	Canvas/Panel/Mode1/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	초기 은냥:
+剑法 + 99	Text	1	Canvas/Panel/Title	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	검법 + 99
+剑法伤害 + 99	Text	1	Canvas/Panel/Mode3	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	검법 피해 + 99
+剑法伤害增加25%，[雨打飞花出手式]，[雪浪剑法]，[雪狼揉云剑法]伤害额外增加150%	Text	1	StatusSub4/Panel/Info/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	검법 피해 25% 증가, [우타비화 출수식], [설랑검법], [설랑유운검법] 피해가 추가로 150% 증가
+剧本专属：	Text	1	Canvas/Panel/Next/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	시나리오 전용:
+加载	Text	1	BattleCanvas/Panel/ActionMenu/BackPrevRound/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	불러오기
+勾选保存战斗阵容后，战斗时会跳过此界面，直接进入战斗 	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	전투 편성을 저장하도록 체크하면, 전투 시 이 화면을 건너뛰고 바로 전투에 들어갑니다 
+北孤线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20009/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	북고선 동료
+十大神器	Text	1	AtlasCanvas/Panel/BG/Equip/Selecter/Body/Viewport/Content/Top10/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	십대신기
+南宋建炎四年（公元1130年）	Text	1	StatusSub6/Panel/Status/Birth/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	남송 건염 4년(서기 1130년)
+南宋江湖地图	Text	1	Canvas/Panel/Next	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	남송 강호 지도
+厚格剑	Text	1	StatusSub4/Panel/Equips/Slot01/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	후격검
+原地打坐	Text	1	BattleCanvas/Panel/ActionMenu/Cancel/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	제자리에서 가부좌 틀기
+取消自动	Text	1	BattleCanvas/Panel/ActionMenu/CancelAuto/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	자동 해제
+古朝货币	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_7/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	고대 왕조 화폐
+可修炼武功数上限	Text	1	StatusSub5/Panel/WuGong/Basic/NumLimit/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	수련 가능한 무공 수 상한
+可在1、2、3号位内选择特性	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/Panel_BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	1, 2, 3번 자리 내에서 특성을 선택할 수 있습니다
+同门切磋之战	Text	1	Canvas/Panel/TryBeforBuy/Buy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	동문 비무전
+周目	Text	1	EventSystem	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	주목
+周目锁	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_8/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	주목쇄
+固定造型	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	고정 외형
+图鉴	Text	1	Main Camera	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	도감
+图鉴数据读取中……	Text	1	AtlasCanvas/Panel/DataDoing/Image/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	도감 데이터를 불러오는 중……
+夜游狐	Text	1	StatusSub6/Panel/Status/Nickname/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	야유호
+大天王降临	Text	1	StatusSub3/Panel/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	대천왕강림
+大江湖 之 「终章」……	Text	1	Canvas	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	대강호 「종장」……
+大江湖传闻宝典	Text	1	Canvas/Panel/WalkMenu/WalkSub/WalkRumour/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	대강호 소문보전
+大江湖图鉴	Text	1	Canvas/Panel/WalkMenu/WalkSub/WalkFieldGuide/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	대강호 도감
+大理会山郡	Text	1	StatusSub6/Panel/Status/Born/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	대리 회산군
+天赋	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_18	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	천부
+天赋点	Text	1	Canvas/Panel/TryBeforBuy/RestoreBuy	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	천부점
+天赋点数	Text	1	StatusSub1/Panel/Area2/Bg2/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	천부 점수
+套装效果	Text	1	StatusSub4/Panel/Info/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	세트 효과
+女	Text	1	StatusSub6/Panel/Status/Line1/Sex/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	여
+如何进行装备？	Text	1	Canvas/Panel/Explore/Guide/BACK/PAD/TitleText	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장비는 어떻게 착용합니까?
+如在战斗中替换上阵队友，可选择「重新战斗」\r\n	Text	1	Canvas/Panel/Next/JoyIcon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	전투 중에 출전 동료를 교체하려면 「재전투」를 선택하세요\r\n
+存档文件读取中……	Text	1	DataRecordCanvas/Panel/DataDoing/Image/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	저장 파일 읽는 중……
+宋	Text	1	StatusSub6/Panel/Status/Country/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	송
+家国立场	Text	1	StatusSub6/Panel/Status/Country/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	가문의 입장
+小江东线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20010/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	소강동선 동료
+少林线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20004/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	소림파 동료
+屏幕类型	Text	1	Canvas/Panel/Mode2/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	화면 유형
+岁	Text	1	StatusSub6/Panel/Status/Line1/Age/End/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	세
+峨眉鋼針	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View/Viewport/Content/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	아미강침
+年龄	Text	1	StatusSub6/Panel/Status/Line1/Age/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	나이
+庚戌正月初二辰时，狗	Text	1	StatusSub6/Panel/Status/Fate/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	경술년 정월 초이틀 진시, 개
+废除	Text	1	WuGongBtn/Delete/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	폐지
+开发人员	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	개발자
+开发者名单 Credit	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	개발자 명단 Credit
+开始强化	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_1/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강화 시작
+强化等级	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/Panel_BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강화 등급
+强化重置	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강화 초기화
+当前修炼	Text	1	StatusSub5/Panel/WuGong/Study/Training/Now/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	현재 수련
+当前修炼名称	Text	1	StatusSub5/Panel/WuGong/Study/Training/Now/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	현재 수련 이름
+当前武功数	Text	1	StatusSub5/Panel/WuGong/Basic/Current/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	현재 무공 수
+快捷图标类型	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_9/IconMask/IconBG/IconPixel/LV/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	단축 아이콘 유형
+快速存档菜单	Text	1	Canvas/Panel/WalkMenu/JoyHint/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	빠른 저장 메뉴
+性别	Text	1	StatusSub6/Panel/Status/Line1/Sex/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	성별
+恢复构买	Text	1	Canvas/Panel/TryBeforeBuy/TryBeforeBuy/RestoreBuy/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	구매 복원
+悟性 +1	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	오성 +1
+成就	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_18	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	업적
+我方上阵成员	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_13/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	아군 출전 멤버
+所有武学	Text	1	AtlasCanvas/Panel/BG/Wugong/Selecter/WugongAll/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든 무학
+所有角色	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/CharatcerAll/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든 캐릭터
+手动存档	Text	1	DataRecordCanvas/Panel/ManualSaveBtn/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	수동 저장
+技能名称 - ENEMY	Text	1	BattleCanvas/Panel/SkillNameEnemy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	스킬 이름 - ENEMY
+技能名称 - PLAYER	Text	1	BattleCanvas/Panel/SkillNamePlayer/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	스킬 이름 - PLAYER
+护心镜	Text	1	StatusSub4/Panel/Equips/Slot02/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	호심경
+抵制不良游戏 拒绝盗版游戏 注意自我保护 谨防受骗上当 适度游戏益脑 沉迷游戏伤身 合理安排时间 享受健康生活 	Text	1	Canvas/Panel/Cover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	불량 게임을 배격하고 불법 복제 게임을 거부합니다 자기 보호에 주의하고 사기에 넘어가지 마십시오 적당한 게임은 머리에 이롭고 과몰입은 몸을 상하게 합니다 시간을 알맞게 나누어 건강한 삶을 누리십시오 
+拳掌，轻功，盗术	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/CloseWait	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	권장, 경공, 도술
+指力	Text	1	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Finger/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	지력
+搜索	TextMeshProUGUI	1	AtlasCanvas/Panel/BG/Search/Text Area/Placeholder	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	검색
+携带物品	Text	1	BattleCanvas/Panel/FlowStatus/Area/Area6/Ttile/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	소지품
+擅长属性：	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	특기 속성:
+攻击 +32	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/Panel_BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	공격 +32
+攻击+5，暴击+10%，暴伤+10%，悟性-2	Text	1	SpecialSlot/Info/Desc	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	공격+5, 치명타+10%, 치명 피해+10%, 오성-2
+攻击时有20%的概率使范围内敌人中毒	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	공격 시 20% 확률로 범위 안의 적을 중독시킵니다
+敌方上阵成员	Text	1	Canvas	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	적군 출전 멤버
+新的游戏	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_3/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	새로운 게임
+无边框	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_8/IconMask/IconBG/IconPixel/LV/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	테두리 없음
+是否同意以下江湖人物（或动物）成为你的随从？	Text	1	Canvas/Panel/Return	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	다음 강호인(또는 동물)을 당신의 수하로 삼는 데 동의하시겠습니까?
+是否快速移动到[襄阳城]	Text	1	Canvas/Panel/TryBeforBuy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	[양양성]으로 빠르게 이동할까요
+显示详细信息	Text	1	AtlasCanvas/Panel/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	상세 정보 보기
+普通	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_9/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	보통
+最新公告	TextMeshProUGUI	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_13/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	최신 공지
+查看所有特性	Text	1	StatusSub3/Panel/TraitPack/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	모든 특성 보기
+棍杖	Text	1	AtlasCanvas/Panel/BG/Wugong/Selecter/Body/Viewport/Content/Stick/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	곤장
+棍棒	Text	1	StatusSub2/Panel/Status/Line3/Stick/NameText	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	곤봉
+歡迎添加遊戲到願望單	Text	1	Canvas/Panel/Explore/BrowseURL/BACK/STEAM_TW/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	위시리스트에 게임을 추가해 주세요
+武功可修炼等级上限	Text	1	StatusSub5/Panel/WuGong/Basic/LVLimit/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무공 수련 가능 등급 상한
+武功暴击率 +13%	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	무공 치명타율 +13%
+武学技法说明	Text	1	StatusSub2/Panel/Status/Info/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 기법 설명
+武学效果	Text	1	Canvas	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 효과
+武学突破	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_3	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학돌파
+武学突破说明	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_15	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 돌파 설명
+武学要理	Text	1	Canvas/Panel/Return/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학의 요체
+江湖一级	Text	1	JourneyTop/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	강호 1급
+江湖大地图	Text	1	Canvas/Panel/WalkMenu/WalkSub/WalkMap/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호 대지도
+江湖宝典	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/CloseAnnouncement	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호보전
+江湖花名	Text	1	StatusSub3/Panel/Title/TitlePack/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호 별호
+注销账号	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_13/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	계정 삭제
+涮锅	Text	1	Canvas/Panel/Menu/CampPot/Pot/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	훠궈
+清水*1,飞蝗石*1	Text	1	BattleCanvas/Panel/GameSet/Player_NEW/Item/Info	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	청수*1, 비황석*1
+游客登录	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	방문자 로그인
+游戏中所有数据进度都保存在本地，卸载游戏等操作将无法恢复。如遇游戏或支付问题，请联系客服QQ：800179233	TextMeshProUGUI	1	Canvas/Panel/Return/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 내 모든 데이터와 진행 상황은 로컬에 저장되므로, 게임 삭제 등의 작업 시 복구할 수 없습니다. 게임이나 결제 관련 문제가 있을 경우, 고객 서비스 QQ: 800179233으로 연락해 주십시오.
+游戏健康忠告	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	게임 건강 권고
+游戏手册	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 설명서
+游戏温馨提示	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	게임 안내
+游戏速度	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_8	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 속도
+烧烤	Text	1	Canvas/Panel/Menu/CampFire/Fire/Text	표시	v102b 캡처에서 같은 글자를 그대로 판독	신규번역	굽기
+特性说明	Text	1	StatusSub3/Panel/TraitInfo/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	특성 설명
+特殊	Text	1	Canvas/Panel/Menu/Chara/Special/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	특수
+玉如意	Text	1	StatusSub4/Panel/Equips/Slot03/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	옥여의
+生辰年	Text	1	StatusSub6/Panel/Status/Birth/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	태어난 해
+用于突破的特性和武功秘籍，突破后将永久消失	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	돌파에 쓰는 특성과 무공 비급은 돌파 뒤 영구히 사라집니다
+皮肤角色	TextMeshProUGUI	1	CharacterModelInfo/PrefabSkin/Text (TMP)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	스킨 캐릭터
+破庙线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20001/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	폐사당 루트 동료
+确认是否快速离开迷宫？	Text	1	Canvas/Panel/WalkMenu/ConfirmLeave/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	미로를 빠르게 떠나겠습니까?
+确认是否要重新战斗？	Text	1	BattleCanvas/Panel/PauseMenu/ConfirmReBattle/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	다시 전투를 진행하시겠습니까?
+確定\n	Text	1	Canvas/Panel/TryBeforBuy/RestoreBuy	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	확인\n
+礼物	Text	1	Canvas/Panel/Menu/Chara/Item/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	선물
+神马玩意一二三	Text	1	Canvas/Panel/Return	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	이게 뭐야 하나둘셋
+离开游戏	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_18/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 나가기
+离开队伍的随从，将彻底离开队伍，请慎重选择\r	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View/Viewport/Content/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	파티를 떠난 수행자는 완전히 파티를 떠나게 되니 신중히 선택하십시오\r
+移动光标	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_14/Selected	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	커서 이동
+移动地图	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_11/Selected	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	지도 이동
+突破	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/Panel_BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	돌파
+窗口	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_5/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	창 모드
+立绘	TextMeshProUGUI	1	CharacterModelInfo/BattleIcon2/Text (TMP)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	일러스트
+立绘头像	TextMeshProUGUI	1	CharacterModelInfo/BattleIcon2/Image/Text (TMP)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	일러스트 초상화
+童子身	Text	1	SpecialSlot/Info/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	동자신
+第一步，点击界面右上角的按钮	Text	1	Canvas/Panel/Explore/Guide/BACK/PAD/InfoText	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	첫 번째 단계, 화면 오른쪽 상단의 버튼을 누르세요
+简体中文	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_2	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	한국어
+籍贯	Text	1	StatusSub6/Panel/Status/Born/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	본적
+继承/取消继承	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_3/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	계승/계승 취소
+继续挑战	Text	1	BattleCanvas/Panel/GameSet/Continue/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계속 도전
+继续随机	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_9/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계속 랜덤
+缩放地图	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_2/Level/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	지도 확대/축소
+羽衣三侠之一	Text	1	StatusSub6/Panel/Status/Duty/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	우의삼협 중 한 명
+羽衣派	Text	1	StatusSub6/Panel/Status/Guild/Text1	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	우의파
+羽衣线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20002/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	우의선 동료
+翻页	Text	1	Canvas/Panel/Return/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	페이지 넘기기
+背包	Text	1	StatusMain/Panel/Menu/Sub|StatusSub7/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	배낭
+背景音乐	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_3/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	배경음악
+自创武功说明	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_14/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	창작 무공 설명
+自创武学	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_10/IconMask/IconBG/IconPixel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	창작 무학
+自动	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/CloseWait	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	자동
+自动战斗	Text	1	BattleCanvas/Panel/ActionMenu/Auto/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	자동 전투
+自定义你的江湖属性	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	당신의 강호 속성을 직접 설정하세요
+自定义你的江湖造型	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/CloseWait/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호의 모습을 직접 꾸며보세요
+自定义造型	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/Panel_BG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	커스텀 외형
+自选分配	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_3/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	직접 분배
+花名	Text	1	StatusSub6/Panel/Status/Nickname/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	가명
+落魄小乞丐	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_2/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	초라한 꼬마 거지
+衡山线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20006/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	항산 루트 동료
+衡山门派武学详情	Text	1	SectCanvas/Panel/TopBanner/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	항산 문파 무학 상세
+装备、特性、特定锻造地点会增加强化等级	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장비, 특성, 특정 단조 장소는 강화 등급을 증가시킵니다
+装备中	Text	1	ItemBtn/Info/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장착 중
+装备强化	Text	1	Canvas/Panel/TryBeforBuy/RestoreBuy	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장비 강화
+西博线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20008/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	서박 루트 동료
+角色姓名	Text	1	Canvas/Panel/Next/JoyIcon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	캐릭터 이름
+试完结束，购买完整版	Text	1	Canvas/Panel/TryBeforeBuy/TryBeforeBuy/Title	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	체험 종료, 정식판 구매
+详细信息	Text	1	BattleCanvas/Panel/ActionMenu/FlowStatus/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	상세 정보
+语言	Text	1	Canvas/Panel/Next/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	언어
+请分别选择敌我双方上阵人员\r	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Price	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	적과 아군 양측의 출전 인원을 각각 선택하십시오\r
+请将同门弟子和随从，分成敌我两阵，进行同门切磋 	Text	1	Canvas/Panel/TryBeforBuy/Panel_BG_Wait/CloseWait/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	같은 문파 제자와 수행자를 아군과 적군 두 진영으로 나누어 동문 겨루기를 진행하십시오 
+读取存档	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View/Viewport	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	불러오기
+账号信息	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_4/IconMask/IconBG/IconPixel/LV/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계정 정보
+账号登录	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Price	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	계정 로그인
+购买完整版解锁剧情模式及修罗模式	Text	1	Canvas/Panel/TryBeforBuy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	정식판을 구매하면 이야기 모드와 수라 모드가 열립니다
+赢	Text	1	BattleCanvas/Panel/Win/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	승리
+距离增伤	Text	1	BattleCanvas/Panel/WuGongDisp/Info/Decrease/Image/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	거리별 피해 증가
+身份	Text	1	StatusSub6/Panel/Status/Duty/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	신분
+输	Text	1	BattleCanvas/Panel/Lose/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	패배
+输入切换为手柄操作	Text	1	InputDeviceChangeCanvas/Panel/InputDeviceChange/ChangeToGamePad/Text 	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	입력이 패드 조작으로 전환되었습니다
+输入切换为键鼠操作	Text	1	InputDeviceChangeCanvas/Panel/InputDeviceChange/ChangeToKeyBoardAndMouse/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	입력이 키보드·마우스 조작으로 전환되었습니다
+返回地图	Text	1	BattleCanvas/Panel/GameSet/Return/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	지도로 돌아가기
+适龄提示	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_16/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	이용 연령 안내
+逃跑	Text	1	BattleCanvas/Panel/ActionMenu/Escape/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	도주
+选择上阵的敌人	Text	1	Canvas/Panel/TryBeforBuy/Buy/Price	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	출전할 적 선택
+选择上阵的角色	Text	1	Canvas	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	출전할 캐릭터 선택
+选择上阵的队友	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_6	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	출전할 아군 선택
+选择上阵角色	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_6	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	출전 캐릭터 선택
+选择你的江湖出身	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/Buy/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	당신의 강호 출신을 선택하세요
+选择你的江湖造型	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Scroll View/Viewport/Content/Text (Legacy)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강호의 외형을 선택하세요
+选择你的游戏模式	Text	1	Canvas/Panel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	게임 모드를 선택하세요
+选择具体武学类型	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_13/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	구체적인 무학 유형 선택
+选择剧本	Text	1	Canvas/Panel/Return	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	시나리오 선택
+选择属性	Text	1	Canvas/Panel/Title	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	속성 선택
+选择强化材料	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_2/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	강화 재료 선택
+选择我方	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_2/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	아군 선택
+选择支1	Text	1	SelButton/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	선택지 1
+选择攻击范围类型	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_11/IconMask/IconBG/IconPixel/IconImage	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	공격 범위 유형 선택
+选择敌方	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_16/Name	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	적 선택
+选择材料	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_18	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	재료 선택
+选择武功	Text	1	Canvas/Panel/Cover	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무공 선택
+选择武学类型	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_14/IconMask/IconBG/IconPixel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	무학 유형 선택
+选择游戏模式	Text	1	Canvas/Panel/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	게임 모드 선택
+选择特性	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_9/IconMask/IconBG	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	특성 선택
+选择角色	Text	1	Canvas/Panel/Title/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	캐릭터 선택
+选择队伍成员	Text	1	Canvas/Panel/Mode2/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	파티원 선택
+通缉道具名称	Text	1	Wanted/RewordItem/Name4Wanted	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	수배 아이템 이름
+道具	Text	1	BattleCanvas/Panel/ActionMenu/Item/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	아이템
+道具分类	Text	1	Canvas/Panel/Return/JoyIcon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	아이템 분류
+道具分類	Text	1	Canvas	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	아이템 분류
+道具名称	Text	1	Canvas/Panel/TryBeforBuy/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	아이템 이름
+那个谁 那啥武功 熟练度100/100	Text	1	BattleCanvas/Panel/SkillBottom/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	누구누구 그 무공 숙련도100/100
+重新战斗，可以替换上阵队友\r	Text	1	BattleCanvas/Panel/PauseMenu/ReBattle/Text (1)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	재전투, 출전 동료를 교체할 수 있습니다\r
+金乌王府线队友	Text	1	AtlasCanvas/Panel/BG/Charatcer/Selecter/Body/Viewport/Content/20003/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	금오왕부 루트 동료
+铜钱	Text	1	WalletCanvas/Panel/TopBanner/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	동전
+锁定属性	Text	1	Icon/Icon/JoyIcon/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	속성 고정
+键鼠	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetTeammate_15/IconMask/IconBG/Icon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	키보드/마우스
+门派	Text	1	StatusSub6/Panel/Status/Guild/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	문파
+门派祖传器物	Text	1	SectCanvas/Panel/TraitsAndItems/ItemList/ItemListTitle/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	문파 대대로 전해 내려오는 기물
+队伍	Text	1	Canvas/Panel/WalkMenu/WalkSub/WalkTeam/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	파티
+队友图鉴	Text	1	AtlasCanvas/Panel/BG/Title/CharacterPanel/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	동료 도감
+随从数量	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/CloseAnnouncement	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	수하 인원
+随机生成1、2、3位特性	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	1, 2, 3개 특성을 무작위로 생성
+隐私协议	Text	1	Canvas/Panel/Next/JoyIcon	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	개인정보 처리방침
+非皮肤角色	TextMeshProUGUI	1	CharacterModelInfo/PrefabNotSkin/Text (TMP)	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	기본 캐릭터
+音效	Text	1	Image/Text/Mode2/TryBeforBuy/Text (Legacy)/SelcetPokemon_9/IconMask/IconBG/IconPixel	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	효과음
+饰物	Text	1	StatusSub4/Panel/Equips/Slot03/Text-01/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	장식품
+驱逐出队	Text	1	Canvas/Panel/TryBeforBuy/BeforeBuyCheck/BG/Btns/BindAccount/Image	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	파티에서 추방
+默认解锁	Text	1	Canvas/Panel/Return	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	기존번역	기본 잠금 해제
+（选择问题）	Text	1	Canvas/Panel/Selector/Ask/Text	표시	정적 라벨(실행 중 세터 없이 프리팹·장면 값으로 표시)	신규번역	(선택 질문)
