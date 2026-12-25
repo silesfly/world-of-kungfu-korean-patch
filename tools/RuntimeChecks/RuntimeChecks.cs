@@ -94,6 +94,7 @@ internal static class RuntimeChecks
         CheckSingleCharCell(plugin, report);
         CheckUsedStamp(plugin, report);
         CheckTraitGlyphMap(plugin, glyphTsv, report);
+        CheckEngineLauncher(plugin, report);
         return report.Finish("runtime (plugin behaviour)");
     }
 
@@ -709,6 +710,113 @@ internal static class RuntimeChecks
             report.Fail("trait glyph: an unknown name produced a reading");
         else
             report.Pass("trait glyph map leaves names it does not know alone");
+    }
+
+    // Every game patch ships EngineLauncher unchanged, so it must not depend on
+    // this patch's types. Called once from Awake on a background thread, it runs
+    // <game root>\HyupPatch\hyup-patcher.exe with -mode auto -quiet -game-dir.
+    // A missing executable is a no-op, and a path with spaces or a trailing
+    // backslash must survive Windows command-line quoting.
+    private static void CheckEngineLauncher(Assembly plugin, Report report)
+    {
+        var type = plugin.GetType("HyupPatch.EngineLauncher", throwOnError: false)
+            ?? plugin.GetType("EngineLauncher", throwOnError: false);
+        var buildArguments = type?.GetMethod("BuildArguments", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic,
+            null, new[] { typeof(string) }, null);
+        var quoteArgument = type?.GetMethod("QuoteArgument", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic,
+            null, new[] { typeof(string) }, null);
+        var enginePath = type?.GetMethod("EnginePath", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic,
+            null, new[] { typeof(string) }, null);
+        var createStartInfo = type?.GetMethod("CreateStartInfo", BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic,
+            null, new[] { typeof(string), typeof(string) }, null);
+        var launch = type?.GetMethods(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic)
+            .FirstOrDefault(m => m.Name == "Launch" && m.GetParameters().Length == 2);
+        if (type == null || buildArguments == null || quoteArgument == null || enginePath == null
+            || createStartInfo == null || launch == null)
+        {
+            report.Fail("engine launcher: EngineLauncher.BuildArguments/QuoteArgument/EnginePath/CreateStartInfo/Launch missing");
+            return;
+        }
+
+        string spacedRoot = "C:\\Games\\World of Kungfu";
+        string spacedExpected = "-mode auto -quiet -game-dir \"C:\\Games\\World of Kungfu\"";
+        string spacedActual = (string)buildArguments.Invoke(null, new object[] { spacedRoot });
+        if (spacedActual == spacedExpected)
+            report.Pass($"engine launcher: path with spaces is quoted ({spacedActual})");
+        else
+            report.Fail($"engine launcher: path with spaces built \"{spacedActual}\", expected \"{spacedExpected}\"");
+
+        string trailingRoot = "C:\\Games\\World of Kungfu\\";
+        string trailingExpected = "-mode auto -quiet -game-dir \"C:\\Games\\World of Kungfu\\\\\"";
+        string trailingActual = (string)buildArguments.Invoke(null, new object[] { trailingRoot });
+        if (trailingActual == trailingExpected)
+            report.Pass($"engine launcher: trailing backslash is doubled before the closing quote ({trailingActual})");
+        else
+            report.Fail($"engine launcher: trailing backslash built \"{trailingActual}\", expected \"{trailingExpected}\"");
+
+        string quoteInput = "C:\\Games\\A \"B\"\\";
+        string quoteExpected = "\"C:\\Games\\A \\\"B\\\"\\\\\"";
+        string quoteActual = (string)quoteArgument.Invoke(null, new object[] { quoteInput });
+        if (quoteActual == quoteExpected)
+            report.Pass("engine launcher: embedded quote and trailing backslash are escaped");
+        else
+            report.Fail($"engine launcher: QuoteArgument returned \"{quoteActual}\", expected \"{quoteExpected}\"");
+
+        string root = "C:\\Games\\World of Kungfu\\";
+        string expectedPath = Path.Combine(root, "HyupPatch", "hyup-patcher.exe");
+        string actualPath = (string)enginePath.Invoke(null, new object[] { root });
+        if (string.Equals(actualPath, expectedPath, StringComparison.OrdinalIgnoreCase))
+            report.Pass("engine launcher: executable path is <game root>\\HyupPatch\\hyup-patcher.exe");
+        else
+            report.Fail($"engine launcher: executable path {Describe(actualPath)}, expected {Describe(expectedPath)}");
+
+        try
+        {
+            object info = createStartInfo.Invoke(null, new object[] { expectedPath, spacedActual });
+            bool useShellExecute = (bool)info.GetType().GetProperty("UseShellExecute").GetValue(info);
+            bool createNoWindow = (bool)info.GetType().GetProperty("CreateNoWindow").GetValue(info);
+            if (!useShellExecute && createNoWindow)
+                report.Pass("engine launcher: start info uses UseShellExecute=false and CreateNoWindow=true");
+            else
+                report.Fail($"engine launcher: UseShellExecute={useShellExecute}, CreateNoWindow={createNoWindow}");
+        }
+        catch (Exception ex)
+        {
+            report.Fail($"engine launcher: CreateStartInfo threw {Describe(ex)}");
+        }
+
+        // No exe under this root: Launch must do nothing and report it did not start a thread.
+        var ensure = type.GetMethod("EnsureEngine", BindingFlags.Static | BindingFlags.NonPublic);
+        var recovery = Directory.CreateTempSubdirectory("wok-engine-");
+        try
+        {
+            string exe = Path.Combine(recovery.FullName, "hyup-patcher.exe");
+            string old = Path.Combine(recovery.FullName, "hyup-patcher.old.exe");
+            File.WriteAllText(old, "previous");
+            if (ensure?.Invoke(null, new object[] { exe }) is true && !File.Exists(old) && File.ReadAllText(exe) == "previous")
+                report.Pass("engine launcher: interrupted swap restored");
+            else report.Fail("engine launcher: interrupted swap not restored");
+            File.WriteAllText(old, "stale");
+            if (ensure?.Invoke(null, new object[] { exe }) is true && File.ReadAllText(exe) == "previous")
+                report.Pass("engine launcher: current engine preferred");
+            else report.Fail("engine launcher: current engine overwritten");
+        }
+        finally { recovery.Delete(true); }
+
+        string missingRoot = Path.Combine(Path.GetTempPath(), "wok-hyup-missing-" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            bool started = (bool)launch.Invoke(null, new object[] { missingRoot, null });
+            bool emptyStarted = (bool)launch.Invoke(null, new object[] { "", null });
+            if (!started && !emptyStarted)
+                report.Pass("engine launcher: missing hyup-patcher.exe is a no-op (no process started, no exception)");
+            else
+                report.Fail($"engine launcher: missing exe launch returned started={started}, empty={emptyStarted}");
+        }
+        catch (Exception ex)
+        {
+            report.Fail($"engine launcher: missing exe launch threw {Describe(ex)}");
+        }
     }
 
     private static void CheckNumerals(Assembly game, Report report)

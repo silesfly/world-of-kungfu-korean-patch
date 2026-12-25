@@ -18,7 +18,7 @@ using UnityEngine.UI;
 
 namespace WorldOfKungfuKoreanPatch
 {
-    [BepInPlugin("com.hyupwiki.twokf.koreanpatch", "World of Kungfu Korean Patch (대강호: 창룡과 백조 한국어 패치)", "1.0.2")]
+    [BepInPlugin("com.hyupwiki.twokf.koreanpatch", "World of Kungfu Korean Patch (대강호: 창룡과 백조 한국어 패치)", "1.0.3")]
     public sealed class TwokfKoreanPatchPlugin : BaseUnityPlugin
     {
         internal static ManualLogSource Log;
@@ -46,6 +46,10 @@ namespace WorldOfKungfuKoreanPatch
             Log = Logger;
             PluginDir = Path.GetDirectoryName(Info.Location) ?? AppDomain.CurrentDomain.BaseDirectory;
 
+            // Runs once in the background. Missing engine or a startup failure
+            // is logged at most once and never reaches the translation path.
+            HyupPatch.EngineLauncher.Launch(Paths.GameRootPath, Log);
+
             LoadTsv(Path.Combine(PluginDir, "data", "translations.tsv"));
             LoadTsv(Path.Combine(PluginDir, "data", "translations_extra.tsv"));
             TryInitFonts();
@@ -57,7 +61,7 @@ namespace WorldOfKungfuKoreanPatch
 
             StartCoroutine(DelayedInitialSweep());
             Log.LogInfo(
-                $"World of Kungfu Korean Patch v1.0.2 ready | Strings={KoMap.Count}, " +
+                $"World of Kungfu Korean Patch v1.0.3 ready | Strings={KoMap.Count}, " +
                 $"SansTmp={(KoreanSansTmp != null ? "OK" : "NULL")}, LegacyFont={(KoreanLegacyFont != null ? "OK" : "NULL")}");
         }
 

@@ -1,0 +1,53 @@
+{
+  "schema": "hyup-patch/1",
+  "patch_id": "world-of-kungfu",
+  "name": "대강호 한글 패치",
+  "version": "1.0.3",
+  "repo": "silesfly/world-of-kungfu-korean-patch",
+  "release": { "manifest": "hyup-patch.json" },
+  "game": { "appid": "1407450", "exe": "TheWorldOfKongfu.exe" },
+  "targets": [
+    "BepInEx",
+    "winhttp.dll",
+    "doorstop_config.ini",
+    ".doorstop_version"
+  ],
+  "previous": [
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/WorldOfKungfuKoreanPatch.dll",
+      "sha256": "2a58603a987e96e09fe451b914d94070f03250cd6dad6902d4de5a3d1f8299f1"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/WorldOfKungfuKoreanPatch.dll",
+      "sha256": "7ba6a4be1aaa0c171c631fc4771ee5491009781cba3be509b5652337368d91bc"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/WorldOfKungfuKoreanPatch.dll",
+      "sha256": "8356161d142148c4f2e0235d1e36432bbac54d268796f0c219bec706a6f0d37d"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/data/translations.tsv",
+      "sha256": "c922a20474a5ffce93f2a63da77efdf6220ea0cc8986d08ee55ee0f0981f0901"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/data/translations.tsv",
+      "sha256": "56f3e8e4d0d6ebf682f18fcc74531e8e612a13444ba2b85161250b39821265d6"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/data/translations.tsv",
+      "sha256": "cc61d71e14474805dd79e814de6b30abebec04577f4e2f8718ae9167283055d4"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/fonts/NotoSansKR-Medium.ttf",
+      "sha256": "5239a89cee9514f9997d92a2710c9b086adbdd08b74c986e1b60e9526e9f0fd9"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/fonts/SongMyung-Regular.ttf",
+      "sha256": "7f90ab20250911560212cc5819c7b205f9c6644bb96b65095d89fcae096bbf58"
+    },
+    {
+      "path": "BepInEx/plugins/WorldOfKungfuKoreanPatch/fonts/OFL.txt",
+      "sha256": "40bd3f35477284c021978816e9d3b8723ff2283fd7065fafaa5bb3004e41b237"
+    }
+  ]
+}

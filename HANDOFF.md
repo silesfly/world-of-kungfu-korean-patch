@@ -1,6 +1,84 @@
+# 대강호: 창룡과 백조 한국어 패치 v1.0.3
+
+## 배포 (2026-12-26)
+- 플러그인은 2026-12-25 검토 수정본(로더 MIT 고지 분리, 설치기 교체 중단 복구)이고 그 뒤 코드 변경은 없다. 공용 설치기는 hyup-patcher `74d865d` 깨끗한 클론에서 빌드했다.
+- 릴리스에는 ZIP 하나가 아니라 **파일 31개를 모두** 올린다. 자동 업데이트가 `hyup-patch.json`을 읽고 개별 파일을 받는다. 다시 빌드하면 설치기 해시가 바뀌므로 매니페스트도 다시 만들어야 한다.
+
+| 파일 | 바이트 | SHA-256 |
+| --- | --- | --- |
+| `WorldOfKungfuKoreanPatch_v1.0.3.zip` | 17,864,845 | `7f6794709d31dbba0b81592ae414e7b10a4c211d2829b70d0eac655c37cbd8e8` |
+| `hyup-patcher.exe` | 19,922,944 | `67d6943f1ebc152749b563433b3fcab1ec582efe8f032e46e475c6b1d0dff8a1` |
+| `hyup-patch.json` | 7,558 | `cdfed37dad9519b035c12e8e182d1fee1f77a651f7f1c26213955a3caea16a89` |
+| `patch.json` | 2,021 | `97a23208b731b4cb19f7e664197aba18adc104de6770fbc784e320b3e92b0e05` |
+| 릴리스 `SHA256SUMS.txt` | 3,000 | `d32992a906b3a59d7a80eb5718771d654f70fd7a5b4d96d536fd63f73635588c` |
+| `WorldOfKungfuKoreanPatch.dll` | 46,080 | `65e1285306ec746ea83cbd18a0b9e24747e5bf49e42bbb144bb4af3c47085472` |
+
+- 저장소의 `SHA256SUMS.txt`에는 ZIP·설치기·DLL·번역표와 문서 표 2개를, 릴리스의 `SHA256SUMS.txt`에는 나머지 공개 파일 30개를 적는다.
+
+### 확인한 것 (Windows, Steam 빌드 17602089, 배포 ZIP에서 푼 설치기)
+- 플러그인 Release 재빌드가 배포 DLL과 같은 해시(경고·오류 0), RuntimeChecks 83/83, 설치기 저장소의 포장 왕복 시험 통과.
+- 새로 설치: 26개 파일 해시 일치, `v1.0.3 ready | Strings=31105, SansTmp=OK, LegacyFont=OK`, 한국어 메인 메뉴.
+- v1.0.2 수동 설치본 위에 덮어쓰기: 26개 파일 일치, 한국어 메인 메뉴.
+- 게임을 켠 채 다시 설치·제거: 대기 화면이 나오고 **취소**하면 바뀐 파일 0.
+- 자동 업데이트 스위치 켜짐/꺼짐 저장. 버전 확인 실패 때 오류 화면 없이 "새 버전은 확인하지 못했습니다"만 표시.
+- 제거: 원본 게임 파일과 세이브 변화 없음. `BepInEx\config\BepInEx.cfg`와 빈 `BepInEx\patchers` 폴더는 남는다.
+
+### NOT_RUN
+- 실제 새 판을 GitHub에서 받아 적용하는 교체(v1.0.3 다음 판이 있어야 가능), 마우스 조작, 메뉴 이후 화면과 세이브 불러오기·저장.
+
+## 준비 기록 (2026-12-25)
+
+## v1.0.3 변경 지점 (P1~P3)
+
+| 파일 | 지점 | 결과 |
+| --- | --- | --- |
+| `src/EngineLauncher.cs` | 새 파일 | 대강호 전용 참조 없는 공용 `HyupPatch.EngineLauncher`(namespace `HyupPatch`). `EnginePath` = `<game root>\HyupPatch\hyup-patcher.exe`, 인자 `-mode auto -quiet -game-dir "<game root>"`, Windows 규칙으로 경로 인용(공백·포함 따옴표·끝 백슬래시 처리). `UseShellExecute=false`, `CreateNoWindow=true`, 백그라운드 스레드에서 `Process.Start`, 종료 대기 없음. exe 없으면 즉시 반환, 전체 try/catch, 실패는 경고 한 줄만. |
+| `src/WorldOfKungfuKoreanPatch.cs` | `TwokfKoreanPatchPlugin.Awake` | `HyupPatch.EngineLauncher.Launch(Paths.GameRootPath, Log)` 한 번 호출(TSV 적재 전). 플러그인 설정 토글 없음. `BepInPlugin` 버전과 ready 로그 `1.0.3`. |
+| `patch.json` | 새 파일(루트) | 예시를 복사해 `version` `1.0.3`으로 맞추고 `previous`를 실제 공개 ZIP 기준 9개 항목으로 교정. |
+| `tools/RuntimeChecks/RuntimeChecks.cs` | `CheckEngineLauncher` | 호출 시험 6개 추가(공백 경로, 끝 백슬래시, 내장 따옴표 인용, exe 경로, 시작 옵션, exe 없음 무동작). |
+| `tools/prepare-payload.ps1` | 새 파일 | 공식 BepInEx 5.4.23.6 `win_x64` 압축에서 설치 파일만 골라 `payload/`(hyup-pack `-deploy` 입력)를 만드는 스크립트. `BepInEx/config/BepInEx.cfg`·문서·`install.cmd`·`uninstall.cmd` 제외. |
+| `README.md` / `RELEASE_NOTES_v1.0.3.md` | 플레이어 문서 | 설치기 사용법, 자동 업데이트와 끄기, 제거, `payload` 수동 복사, payload 내용, v1.0.3 변경·확인/미확인 범위. `install.cmd`/`uninstall.cmd` 안내 삭제. |
+| `.gitignore` | `payload/` | 페이로드 빌드 산출물이 커밋되지 않게 추가. |
+
+### P2 `previous` 해시 근거 (실제 공개 릴리스 ZIP, `gh release download`)
+
+- `v1.0.0` 태그 `v1.0.0-20261218`, 자산 `WorldOfKungfuKoreanPatch_v1.0.0.zip` 6,558,949바이트 SHA-256 `ccef6f6dc0033ed7dbf31f8a48b92b4f37d76a8c95c37f435698bb9e185ca603`: DLL `2a58603a…`, TSV `c922a204…`.
+- `v1.0.1`: 자산 6,560,444바이트 SHA-256 `ac1f06fce682fd51dbfa7b543fb80a9e0ad35584634e0c7d838dceabfd9caf22`: DLL `7ba6a4be…`, TSV `56f3e8e4…`.
+- `v1.0.2`: 자산 6,578,835바이트 SHA-256 `941a547239c21f9d7a81a5a2f630511a48d33b673e649f3a94ffa409edbd0315`: DLL `8356161d…`, TSV `cc61d71e…`.
+- 글꼴 3파일은 세 릴리스 모두 동일: `NotoSansKR-Medium.ttf` `5239a89c…`, `SongMyung-Regular.ttf` `7f90ab20…`, `OFL.txt` `40bd3f35…`.
+- 합계 `previous` 9항목(DLL 3 + TSV 3 + 글꼴 3). BepInEx 로더 파일(`BepInEx/core/**`, `winhttp.dll`, `doorstop_config.ini`, `.doorstop_version`, `BepInEx/config/BepInEx.cfg`)은 넣지 않았다. 작업 트리의 `SHA256SUMS.txt`나 이전 예시의 미공개 `4aba8143…` DLL 해시는 쓰지 않았다.
+- 현재 `hyup-patcher` 검증기(`internal/patchcfg.Parse`) 실행 결과: `VALID patch_id=world-of-kungfu version=1.0.3 previous=9 targets=4 game=1407450/TheWorldOfKongfu.exe`.
+
+### P3 BepInEx 최신 안정판 확인과 차이
+
+- 공식 GitHub 릴리스 API 확인: 최신 안정판(prerelease=false, draft=false)은 `v5.4.23.6`(2026-10-23 게시). 기존 v1.0.2 페이로드는 `5.4.23.2`였다.
+- 바뀐 파일: `.doorstop_version` `4.3.0`→`4.6.0`, `winhttp.dll` `d3b62f4c…`→`0f39399e…`, `BepInEx/core/0Harmony20.dll`, `BepInEx.Harmony.dll`, `BepInEx.Preloader.dll/.xml`, `BepInEx.dll/.xml`, `HarmonyXInterop.dll`. 그대로인 파일: `0Harmony.dll`, `0Harmony.xml`, `BepInEx.Harmony.xml`, `Mono.Cecil*`, `MonoMod*`, `doorstop_config.ini`. 공식 `BepInEx_win_x64_5.4.23.6.zip` SHA-256 `6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755`(642,076바이트, 22파일), 업스트림 changelog 10커밋(UnityDoorstop 4.6.0, macOS arm64, chainloader 로그 콜백 수정 등).
+- 공식 ZIP에는 `BepInEx/config/BepInEx.cfg`가 없지만, 배포 구성에 섞이지 않도록 준비 스크립트가 허용 목록만 복사하고 `BepInEx/config/BepInEx.cfg` 존재 시 실패한다. BepInEx 5.4.23.6으로 올린 뒤 게임 실행도 확인했다(위 「확인한 것」).
+
+### ZIP 포장 절차
+
+1. 플러그인 Release 빌드(Windows): `dotnet.exe build src\WorldOfKungfuKoreanPatch.csproj -c Release -p:GameDir="C:\Program Files (x86)\Steam\steamapps\common\TWOKF"` → `src\bin\Release\net472\WorldOfKungfuKoreanPatch.dll`(배포 해시는 위 표).
+2. 글꼴 3파일(`NotoSansKR-Medium.ttf`, `SongMyung-Regular.ttf`, `OFL.txt`)을 v1.0.2 공개 ZIP의 `BepInEx\plugins\WorldOfKungfuKoreanPatch\fonts\` 또는 같은 해시가 있는 폴더에서 준비한다.
+3. `powershell.exe -WindowStyle Hidden -NoProfile -NonInteractive -InputFormat None -ExecutionPolicy Bypass -File tools\prepare-payload.ps1 -PluginDll <빌드 DLL> -FontsDir <글꼴 폴더> -OutDir payload` 실행. `-BepInExZip`을 주지 않으면 공식 `BepInEx_win_x64_5.4.23.6.zip`을 내려받아 SHA-256을 검증한다. 결과 `payload\`에는 `patch.json` + 설치 파일 26개가 들어가고 `BepInEx/config/BepInEx.cfg`, `install.cmd`, `uninstall.cmd`, 문서·라이선스·changelog는 없다.
+4. `hyup-patcher` 저장소에서 공용 설치기(`hyup-pack`과 `hyup-patcher.exe`, Windows 빌드)를 준비한다. 현재 `hyup-pack` CLI는 `-deploy`, `-exe`, `-out`, `-tag`, `-zip-name`, `-installer`를 받는다.
+5. `hyup-pack -deploy payload -exe <hyup-patcher.exe> -out <출력 폴더> -zip-name WorldOfKungfuKoreanPatch_v1.0.3.zip` 실행. 결과 ZIP의 `hyup-patcher.exe`·`patch.json`·`hyup-patch.json`·`payload/<asset>`(평탄화 자산) 구조와 `BepInEx/config/BepInEx.cfg` 부재를 확인한다.
+6. 루트 `SHA256SUMS.txt`와 릴리스 노트의 크기·해시를 새 산출물로 갱신하고, 출력 폴더의 31개 파일을 릴리스에 모두 올린다.
+
+### 코드·문서 충돌
+
+| 항목 | 내용 | 상태 |
+| --- | --- | --- |
+| 설치 경로 이중화 | 이전 `README.md`는 `install.cmd`/`uninstall.cmd`를 안내했으나 새 ZIP에서 제외하고 설치기 창 하나로 통일 | **RESOLVED** — README 재작성, 준비 스크립트에서 제외. 저장소의 `install.cmd`/`uninstall.cmd`는 과거 파일로 남아 있고 배포 구성에 들어가지 않음 |
+| 버전·BepInEx | 이전 README·문서는 v1.0.2 / BepInEx 5.4.23.2 기준 | **RESOLVED** — README·릴리스 노트를 v1.0.3 / 5.4.23.6으로 갱신 |
+| `previous` 예시 | `hyup-patcher/examples/world-of-kungfu/patch.json`이 v1.0.0·v1.0.2 DLL 해시를 빠뜨리고 미공개 해시 `4aba8143…`을 포함 | **RESOLVED** — 이 저장소 루트 `patch.json`은 실제 공개 ZIP 기준 9항목. 다른 저장소 예시는 그대로 둠 |
+| `SHA256SUMS.txt` | 저장소 루트 파일이 v1.0.2 항목을 담고 있었음 | **RESOLVED** — v1.0.3 항목으로 갱신 |
+| `install.cmd` 문구 | `v1.0.2` 완료 문구가 남은 과거 파일 | **RESOLVED** — 새 배포 구성에서 제외하고 README에서 안내 삭제. 파일 자체는 이력 보존을 위해 삭제하지 않음 |
+
+---
+
 # 대강호: 창룡과 백조 한국어 패치 v1.0.2
 
-- 현재 상태: `v1.0.2` 공개 준비 완료(`release/v1.0.2` 단일 커밋, `fix/display-leaks`와 같은 트리). 5090 Windows 실기(2026-12-24, 1280×720 창)에서 특성 목록 120×120 카드 「사용됨」 겹침 해소·해제/재선택 전환·무공 「범위 증폭」 유/무·메뉴→불러오기→필드 정상·BepInEx 경고·오류·예외 0 확인, 독립 코드 검토 승인. 80×80 작은 카드는 1280×720에서 「사용됨」이 뭉쳐 보이고 1920×1080 실기·동료 화면·실제 장착·저장 왕복·게임 중 언어 전환은 NOT_RUN(아래 절). 공개 전 점검에서 문서와 DLL 디버그 정보의 개인 경로·내부 호스트 이름을 제거하고 DLL 재빌드·재포장 완료(31파일, 아래 「공개 전 점검 정리」·「배포 ZIP」). 푸시·태그·릴리스는 하지 않았다.
+- 당시 상태: `v1.0.2` 공개 준비 완료(`release/v1.0.2` 단일 커밋, `fix/display-leaks`와 같은 트리). 5090 Windows 실기(2026-12-24, 1280×720 창)에서 특성 목록 120×120 카드 「사용됨」 겹침 해소·해제/재선택 전환·무공 「범위 증폭」 유/무·메뉴→불러오기→필드 정상·BepInEx 경고·오류·예외 0 확인, 독립 코드 검토 승인. 80×80 작은 카드는 1280×720에서 「사용됨」이 뭉쳐 보이고 1920×1080 실기·동료 화면·실제 장착·저장 왕복·게임 중 언어 전환은 NOT_RUN(아래 절). 공개 전 점검에서 문서와 DLL 디버그 정보의 개인 경로·내부 호스트 이름을 제거하고 DLL 재빌드·재포장 완료(31파일, 아래 「공개 전 점검 정리」·「배포 ZIP」). 2026-12-25 공개했다.
 - 번역 행 수 `31,105`행(직전 `30,992`행 + 신규 113행 = 표시 103 + 불확실 7 + 덮임 3). 이번 3·4차 수정은 값 교정 6행만 있어 행 수 불변.
 
 ## v1.0.2 변경 지점

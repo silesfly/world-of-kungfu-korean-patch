@@ -1,3 +1,5 @@
 *.zip
 bin/
 obj/
+/payload/
+/payload.BepInEx-LICENSE.txt
